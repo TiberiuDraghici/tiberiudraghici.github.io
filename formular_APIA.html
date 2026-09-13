@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="ro" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Formular Evaluare APIA Gratuită | Dr. Ing. Tiberiu Drăghici</title>
+    <meta name="description" content="Completați formularul de evaluare APIA gratuit și aflați la ce subvenții și eco-scheme sunteți eligibil (eco-scheme, sprijin cuplat, CIS-YF.) Dr. Ing. Tiberiu Drăghici, specialist agricol Sibiu.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Dr. Ing. Tiberiu Drăghici">
+    <link rel="canonical" href="https://tiberiudraghici.github.io/formular_APIA.html">
+
+    <meta name="geo.region" content="RO-SB">
+    <meta name="geo.placename" content="Sibiu">
+
+    <meta name="theme-color" content="#1b3022">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Dr. Ing. Tiberiu Drăghici">
+    <meta property="og:title" content="Formular Evaluare APIA Gratuită | Dr. Ing. Tiberiu Drăghici">
+    <meta property="og:description" content="Completați formularul și primiți o analiză personalizată a schemelor de sprijin APIA la care aveți dreptul.">
+    <meta property="og:url" content="https://tiberiudraghici.github.io/formular_APIA.html">
+    <meta property="og:locale" content="ro_RO">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'tech-green': '#1b3022',
+                        'organic-beige': '#fdfaf5',
+                        'accent-green': '#2d5a27',
+                        'soft-gold': '#c5a059',
+                    },
+                    fontFamily: {
+                        serif: ['"DM Serif Display"', 'Georgia', 'serif'],
+                        sans: ['"DM Sans"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'DM Sans', sans-serif; }
+        h1, h2, h3, .serif { font-family: 'DM Serif Display', serif; }
+
+        .glass-card {
+            background: rgba(255,255,255,0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.4);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1b3022 0%, #2d5a27 60%, #3d7a36 100%);
+        }
+        .fade-up {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .section-line {
+            width: 48px; height: 3px;
+            background: linear-gradient(90deg, #2d5a27, #c5a059);
+            border-radius: 2px;
+            margin: 0 auto 2rem;
+        }
+        .sr-only {
+            position: absolute; width: 1px; height: 1px;
+            padding: 0; margin: -1px; overflow: hidden;
+            clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+        }
+
+        /* ── Form cards ── */
+        .form-card {
+            background: #ffffff;
+            border-radius: 1.25rem;
+            border: 1px solid rgba(209,250,229,0.7);
+            box-shadow: 0 2px 14px rgba(27,48,34,0.06);
+            padding: 1.75rem;
+            margin-bottom: 1.5rem;
+        }
+        @media (min-width: 640px) { .form-card { padding: 2.25rem; } }
+
+        .form-card-header {
+            display: flex;
+            align-items: center;
+            gap: 0.875rem;
+            margin-bottom: 1.75rem;
+            padding-bottom: 1.125rem;
+            border-bottom: 1px solid rgba(209,250,229,0.9);
+        }
+
+        .step-badge {
+            display: flex; align-items: center; justify-content: center;
+            width: 2.125rem; height: 2.125rem; border-radius: 50%;
+            background: linear-gradient(135deg, #2d5a27, #3d7a36);
+            color: white; font-size: 0.8rem; font-weight: 700;
+            flex-shrink: 0; box-shadow: 0 2px 8px rgba(45,90,39,0.25);
+        }
+        .step-badge-gold {
+            background: linear-gradient(135deg, #c5a059, #a07840);
+            box-shadow: 0 2px 8px rgba(197,160,89,0.3);
+        }
+        .step-badge-check {
+            background: linear-gradient(135deg, #059669, #047857);
+            box-shadow: 0 2px 8px rgba(5,150,105,0.3);
+        }
+        .sub-badge {
+            display: flex; align-items: center; justify-content: center;
+            width: 1.75rem; height: 1.75rem; border-radius: 50%;
+            background: rgba(197,160,89,0.12);
+            border: 1.5px solid #c5a059;
+            color: #92703c; font-size: 0.7rem; font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        /* ── Inputs ── */
+        .inp {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border-radius: 0.75rem;
+            border: 1.5px solid #e2e8f0;
+            font-size: 0.875rem;
+            font-family: 'DM Sans', sans-serif;
+            transition: border-color 0.2s, box-shadow 0.2s;
+            background: white;
+            color: #1e293b;
+            outline: none;
+        }
+        .inp:focus { border-color: #2d5a27; box-shadow: 0 0 0 3px rgba(45,90,39,0.11); }
+        .inp.err   { border-color: #f87171; box-shadow: 0 0 0 3px rgba(248,113,113,0.11); }
+        .inp::placeholder { color: #94a3b8; }
+
+        .lbl {
+            display: block;
+            font-size: 0.78rem; font-weight: 700;
+            color: #1b3022;
+            text-transform: uppercase; letter-spacing: 0.05em;
+            margin-bottom: 0.45rem;
+        }
+        .field-note { font-size: 0.73rem; color: #64748b; margin-top: 0.35rem; line-height: 1.45; }
+
+        /* error messages */
+        .ferr {
+            display: none;
+            align-items: center; gap: 0.3rem;
+            color: #ef4444; font-size: 0.73rem; margin-top: 0.375rem;
+        }
+        .ferr.show { display: flex; }
+
+        /* important badge */
+        .imp {
+            display: inline-flex; align-items: center; gap: 0.2rem;
+            font-size: 0.68rem; font-weight: 700;
+            color: #c5a059;
+            background: rgba(197,160,89,0.1);
+            border: 1px solid rgba(197,160,89,0.3);
+            border-radius: 0.35rem;
+            padding: 0.1rem 0.45rem;
+            margin-left: 0.4rem; vertical-align: middle;
+        }
+
+        /* ── DA/NU buttons ── */
+        .path-btn {
+            display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+            padding: 0.875rem 2.25rem;
+            border-radius: 0.875rem;
+            border: 2px solid #2d5a27;
+            font-size: 1rem; font-weight: 700; letter-spacing: 0.07em;
+            cursor: pointer; transition: all 0.2s;
+            background: white; color: #2d5a27;
+            min-width: 130px;
+        }
+        .path-btn:hover { background: rgba(45,90,39,0.06); }
+        .path-btn.active {
+            background: #2d5a27; color: white;
+            box-shadow: 0 4px 16px rgba(45,90,39,0.28);
+        }
+
+        /* ── Upload zone ── */
+        .upload-zone {
+            border: 2px dashed #a7f3d0;
+            border-radius: 1rem;
+            padding: 2.25rem 1.5rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            background: rgba(240,253,244,0.45);
+            position: relative;
+        }
+        .upload-zone:hover, .upload-zone.drag-over {
+            border-color: #2d5a27;
+            background: rgba(45,90,39,0.05);
+        }
+        .upload-zone.has-file { border-color: #2d5a27; border-style: solid; }
+        .upload-zone input[type="file"] {
+            position: absolute; inset: 0; opacity: 0;
+            cursor: pointer; width: 100%; height: 100%;
+        }
+
+        /* ── Sector checkboxes ── */
+        .sector-cb {
+            display: flex; align-items: flex-start; gap: 0.875rem;
+            cursor: pointer;
+            padding: 0.875rem 1rem;
+            border-radius: 0.75rem;
+            border: 1.5px solid #e2e8f0;
+            transition: all 0.2s;
+            user-select: none;
+        }
+        .sector-cb:hover { border-color: rgba(45,90,39,0.4); background: rgba(45,90,39,0.03); }
+        .sector-cb input[type="checkbox"] {
+            width: 1.125rem; height: 1.125rem;
+            accent-color: #2d5a27;
+            margin-top: 0.15rem; flex-shrink: 0; cursor: pointer;
+        }
+        .sector-cb.checked { border-color: #2d5a27; background: rgba(45,90,39,0.05); }
+
+        /* ── Repeatable rows ── */
+        .rep-row { display: flex; gap: 0.625rem; align-items: flex-end; margin-bottom: 0.625rem; }
+
+        .btn-del {
+            display: flex; align-items: center; justify-content: center;
+            width: 2.6rem; height: 2.75rem; flex-shrink: 0;
+            border-radius: 0.625rem;
+            border: 1.5px solid #fca5a5;
+            color: #ef4444; background: white;
+            cursor: pointer; transition: all 0.2s;
+        }
+        .btn-del:hover { background: #fef2f2; border-color: #ef4444; }
+
+        .btn-add {
+            display: inline-flex; align-items: center; gap: 0.45rem;
+            font-size: 0.84rem; font-weight: 600;
+            color: #2d5a27;
+            border: 1.5px solid rgba(45,90,39,0.35);
+            border-radius: 0.625rem;
+            padding: 0.5rem 1rem;
+            background: white;
+            cursor: pointer; transition: all 0.2s;
+            margin-top: 0.375rem;
+        }
+        .btn-add:hover { background: rgba(45,90,39,0.06); border-color: #2d5a27; }
+
+        /* animal/pom group card */
+        .group-card {
+            background: #fdfaf5;
+            border-radius: 0.875rem;
+            border: 1px solid rgba(209,250,229,0.8);
+            padding: 1.125rem;
+            margin-bottom: 0.75rem;
+        }
+        .btn-del-group {
+            display: inline-flex; align-items: center; gap: 0.35rem;
+            font-size: 0.73rem; font-weight: 600;
+            color: #f87171; cursor: pointer; transition: color 0.2s;
+            background: none; border: none; padding: 0;
+        }
+        .btn-del-group:hover { color: #dc2626; }
+
+        /* ── GDPR block ── */
+        .gdpr-wrap {
+            display: flex; align-items: flex-start; gap: 0.875rem;
+            cursor: pointer;
+            padding: 1rem 1.125rem;
+            border-radius: 0.875rem;
+            border: 1.5px solid #e2e8f0;
+            background: rgba(240,253,244,0.45);
+            transition: all 0.2s;
+        }
+        .gdpr-wrap:hover { border-color: rgba(45,90,39,0.35); }
+        .gdpr-wrap input[type="checkbox"] {
+            width: 1.25rem; height: 1.25rem;
+            accent-color: #2d5a27;
+            margin-top: 0.15rem; flex-shrink: 0;
+        }
+
+        /* ── Submit button ── */
+        .submit-btn {
+            width: 100%;
+            padding: 1.125rem 2rem;
+            background: linear-gradient(135deg, #1b3022, #2d5a27);
+            color: white;
+            font-weight: 700; font-size: 0.875rem;
+            letter-spacing: 0.07em; text-transform: uppercase;
+            border: none; border-radius: 0.875rem;
+            cursor: pointer; transition: all 0.25s;
+            box-shadow: 0 4px 18px rgba(27,48,34,0.22);
+        }
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 26px rgba(27,48,34,0.3);
+            background: linear-gradient(135deg, #2d5a27, #3d7a36);
+        }
+        .submit-btn:active { transform: translateY(0); }
+
+        /* ── Reveal animation ── */
+        @keyframes revealUp {
+            from { opacity: 0; transform: translateY(14px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        .reveal { animation: revealUp 0.38s ease forwards; }
+
+        /* ── Misc ── */
+        .divider { border-top: 1px solid rgba(209,250,229,0.7); margin: 1.5rem 0; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .fade-up, .submit-btn, .reveal { transition: none !important; animation: none !important; }
+            .fade-up { opacity: 1; transform: none; }
+            html { scroll-behavior: auto; }
+        }
+    </style>
+</head>
+
+<body class="bg-organic-beige text-slate-800 leading-relaxed">
+
+    <a href="#main-content" class="sr-only">Sari la conținut</a>
+
+    <!-- ═══════════════════════════ NAVIGAȚIE ═══════════════════════════ -->
+    <nav class="fixed w-full z-50 glass-card border-b border-emerald-100" aria-label="Navigație principală">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="flex items-center text-xs font-bold rounded-lg overflow-hidden border border-accent-green/30 shrink-0" role="group" aria-label="Selector de limbă">
+                    <a href="index.html" class="px-2 py-1 bg-accent-green text-white">RO</a>
+                    <a href="en/index.html" hreflang="en" aria-label="Switch to English version" class="px-2 py-1 text-accent-green hover:bg-emerald-50 transition-colors">EN</a>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-accent-green rounded-full flex items-center justify-center text-white font-bold text-xs" aria-hidden="true">TD</div>
+                    <span class="font-bold text-accent-green tracking-tight">Dr. Ing. Tiberiu Drăghici</span>
+                </div>
+            </div>
+
+            <div class="hidden md:flex space-x-8 text-sm font-semibold uppercase tracking-wider text-accent-green/80 items-center">
+                <a href="index.html" class="hover:text-accent-green transition-colors">Acasă</a>
+                <a href="index.html#instrumente" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Instrumente</a>
+                <a href="index.html#servicii" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Servicii</a>
+                <a href="experiente.html" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Experiențe</a>
+                <a href="https://www.upwork.com/freelancers/~01bc0040b4eaa3fdcf?mp_source=share" target="_blank" rel="noopener noreferrer" aria-label="Vezi profilul Upwork" class="flex items-center gap-1.5 px-4 py-2 bg-[#14a800] text-white rounded-lg hover:bg-[#108a00] transition-all normal-case">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>
+                    Upwork
+                </a>
+                <a href="index.html#contact" class="px-4 py-2 bg-accent-green text-white rounded-lg hover:bg-emerald-600 transition-all">Contact</a>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-accent-green hover:text-emerald-600 focus:outline-none" aria-label="Deschide meniu" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-emerald-100 absolute w-full shadow-lg">
+            <div class="flex flex-col px-6 py-4 space-y-4 text-sm font-semibold uppercase tracking-wider text-accent-green/80 text-center">
+                <a href="index.html" class="hover:text-accent-green transition-colors">Acasă</a>
+                <a href="index.html#instrumente" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Instrumente</a>
+                <a href="index.html#servicii" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Servicii</a>
+                <a href="experiente.html" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Experiențe</a>
+                <a href="https://www.upwork.com/freelancers/~01bc0040b4eaa3fdcf?mp_source=share" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 px-4 py-2 bg-[#14a800] text-white rounded-lg hover:bg-[#108a00] transition-all normal-case">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>
+                    Upwork
+                </a>
+                <a href="index.html#contact" class="px-4 py-2 bg-accent-green text-white rounded-lg hover:bg-emerald-600 transition-all">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════ MAIN ═══════════════════════════ -->
+    <main id="main-content">
+
+        <!-- HERO (smaller, no image) -->
+        <header class="hero-gradient pt-32 pb-14 md:pt-44 md:pb-20 relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10" aria-hidden="true">
+                <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <path d="M0 100 C 20 0 50 0 100 100 Z" fill="white"/>
+                </svg>
+            </div>
+            <div class="absolute -right-4 -top-4 w-48 h-48 md:w-96 md:h-96 bg-accent-green/20 rounded-full blur-3xl" aria-hidden="true"></div>
+            <div class="max-w-3xl mx-auto px-6 relative z-10 text-center">
+                <span class="inline-block px-3 py-1 bg-white/10 text-emerald-200 text-xs font-bold uppercase tracking-widest rounded-full mb-5 border border-white/20">
+                    Evaluare gratuită · APIA 2025
+                </span>
+                <h1 class="text-3xl md:text-5xl font-bold text-white mb-5 leading-tight serif">
+                    Formular de evaluare <em class="text-emerald-400 not-italic">subvenții APIA</em>
+                </h1>
+                <p class="text-base md:text-lg text-emerald-50/80 max-w-2xl mx-auto">
+                    Completați formularul de mai jos și veți primi o analiză personalizată a schemelor de sprijin pentru care sunteți eligibil (eco-scheme, sprijin cuplat, CIS-YF și altele).
+                </p>
+            </div>
+        </header>
+
+        <!-- FORM SECTION -->
+        <section class="py-12 md:py-18" aria-labelledby="form-heading">
+            <div class="max-w-4xl mx-auto px-4 md:px-6">
+                <h2 id="form-heading" class="sr-only">Formular evaluare APIA</h2>
+
+                <form id="apia-form" novalidate>
+
+                    <!-- ══════ BLOC 1 · DATE IDENTIFICARE ══════ -->
+                    <div class="form-card fade-up">
+                        <div class="form-card-header">
+                            <span class="step-badge" aria-hidden="true">1</span>
+                            <div>
+                                <h2 class="text-lg font-bold text-tech-green serif leading-tight">Date de identificare și contact</h2>
+                                <p class="text-xs text-slate-500 mt-0.5">Informații despre fermier</p>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+
+                            <!-- Nume -->
+                            <div>
+                                <label for="f-nume" class="lbl">Nume <span class="text-red-500">*</span></label>
+                                <input type="text" id="f-nume" name="nume" class="inp" placeholder="Ex: Popescu" autocomplete="family-name">
+                                <p id="err-nume" class="ferr" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
+                            </div>
+
+                            <!-- Prenume -->
+                            <div>
+                                <label for="f-prenume" class="lbl">Prenume <span class="text-red-500">*</span></label>
+                                <input type="text" id="f-prenume" name="prenume" class="inp" placeholder="Ex: Ion" autocomplete="given-name">
+                                <p id="err-prenume" class="ferr" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
+                            </div>
+
+                            <!-- Telefon -->
+                            <div>
+                                <label for="f-telefon" class="lbl">Număr de telefon <span class="text-red-500">*</span></label>
+                                <input type="tel" id="f-telefon" name="telefon" class="inp" placeholder="07XX XXX XXX" autocomplete="tel">
+                                <p id="err-telefon" class="ferr" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
+                            </div>
+
+                            <!-- Email -->
+                            <div>
+                                <label for="f-email" class="lbl">
+                                    Email <span class="text-red-500">*</span>
+                                    <span class="imp">
+                                        <svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+                                        necesar pentru analiză
+                                    </span>
+                                </label>
+                                <input type="email" id="f-email" name="email" class="inp" placeholder="email@domeniu.ro" autocomplete="email">
+                                <p class="field-note">Analiza de eficiență va fi transmisă pe această adresă.</p>
+                                <p id="err-email" class="ferr" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
+                            </div>
+
+                            <!-- Varsta -->
+                            <div>
+                                <label for="f-varsta" class="lbl">
+                                    Vârsta fermierului <span class="text-red-500">*</span>
+                                </label>
+                                <input type="number" id="f-varsta" name="varsta" class="inp" placeholder="Ex: 34" min="18" max="100">
+                                <p id="err-varsta" class="ferr" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
+                            </div>
+
+                            <!-- Forma de organizare -->
+                            <div>
+                                <label for="f-forma-org" class="lbl">Forma de organizare <span class="text-red-500">*</span></label>
+                                <select id="f-forma-org" name="forma_organizare" class="inp">
+                                    <option value="">-- Selectați --</option>
+                                    <option value="PF">PF – Persoană Fizică</option>
+                                    <option value="PFA">PFA – Persoană Fizică Autorizată</option>
+                                    <option value="II">II – Întreprindere Individuală</option>
+                                    <option value="IF">IF – Întreprindere Familială</option>
+                                    <option value="SRL">SRL – Societate cu Răspundere Limitată</option>
+                                </select>
+                                <p id="err-forma-org" class="ferr" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
+                            </div>
+
+                            <!-- Agricultura ecologica -->
+                            <div class="sm:col-span-2">
+                                <label for="f-eco" class="lbl">Practicați agricultura ecologică? <span class="text-red-500">*</span></label>
+                                <select id="f-eco" name="agricultura_ecologica" class="inp">
+                                    <option value="">-- Selectați --</option>
+                                    <option value="nu">Nu</option>
+                                    <option value="da">Da</option>
+                                    <option value="conversie">În conversie</option>
+                                </select>
+                                <p id="err-eco" class="ferr" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
+                            </div>
+
+                        </div>
+                    </div><!-- /bloc 1 -->
+
+
+                    <!-- ══════ BLOC 2 · TRIGGER DA/NU ══════ -->
+                    <div class="form-card fade-up">
+                        <div class="form-card-header">
+                            <span class="step-badge" aria-hidden="true">2</span>
+                            <div>
+                                <h2 class="text-lg font-bold text-tech-green serif leading-tight">Cerere anterioară APIA</h2>
+                                <p class="text-xs text-slate-500 mt-0.5">Răspunsul dvs. determină ce informații vă solicităm în continuare</p>
+                            </div>
+                        </div>
+
+                        <p class="text-sm font-semibold text-slate-700 mb-5">Ați depus cerere APIA în campania anterioară?</p>
+
+                        <div class="flex flex-col sm:flex-row gap-4" role="group" aria-label="Selectați DA sau NU">
+                            <button type="button" id="btn-da" class="path-btn" aria-pressed="false">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                DA
+                            </button>
+                            <button type="button" id="btn-nu" class="path-btn" aria-pressed="false">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/></svg>
+                                NU
+                            </button>
+                        </div>
+                        <p id="err-path" class="ferr mt-3" role="alert">
+                            <svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+                            <span>Selectați DA sau NU pentru a continua.</span>
+                        </p>
+                    </div><!-- /bloc 2 -->
+
+
+                    <!-- ══════ BLOC 4A · UPLOAD (hidden) ══════ -->
+                    <div id="bloc-4a" class="form-card hidden" aria-live="polite">
+                        <div class="form-card-header">
+                            <span class="step-badge step-badge-gold" aria-hidden="true">3</span>
+                            <div>
+                                <h2 class="text-lg font-bold text-tech-green serif leading-tight">Cerere de plată anterioară</h2>
+                                <p class="text-xs text-slate-500 mt-0.5">Încărcați documentul din campania precedentă</p>
+                            </div>
+                        </div>
+
+                        <label for="f-upload" class="lbl mb-3 block">
+                            Cerere de plată APIA (PDF) <span class="text-red-500">*</span>
+                        </label>
+
+                        <div class="upload-zone" id="upload-zone" role="button" tabindex="0" aria-label="Zonă upload fișier PDF (faceți clic sau trageți fișierul)">
+                            <input type="file" id="f-upload" name="cerere_pdf" accept=".pdf" aria-label="Selectați fișierul PDF">
+
+                            <!-- Placeholder state -->
+                            <div id="upload-placeholder">
+                                <div class="w-14 h-14 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <svg class="w-7 h-7 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/></svg>
+                                </div>
+                                <p class="text-sm font-semibold text-slate-700 mb-1">Trageți fișierul PDF aici</p>
+                                <p class="text-xs text-slate-500">sau faceți clic pentru a selecta din memoria device-ului</p>
+                                <p class="text-xs text-slate-400 mt-3 font-medium">Doar fișiere <strong>PDF</strong> &nbsp;·&nbsp; Maxim <strong>25 MB</strong></p>
+                            </div>
+
+                            <!-- Preview state (hidden until file selected) -->
+                            <div id="upload-preview" class="hidden">
+                                <div class="w-14 h-14 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <svg class="w-7 h-7 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                </div>
+                                <p id="upload-name" class="text-sm font-bold text-accent-green mb-0.5 break-all px-4"></p>
+                                <p id="upload-size" class="text-xs text-slate-500"></p>
+                                <p class="text-xs text-slate-400 mt-2">Faceți clic pentru a schimba fișierul</p>
+                            </div>
+                        </div>
+                        <p id="err-upload" class="ferr mt-2" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
+                    </div><!-- /bloc 4A -->
+
+
+                    <!-- ══════ BLOC 4B · DETALII EXPLOATAȚIE (hidden) ══════ -->
+                    <div id="bloc-4b" class="hidden" aria-live="polite">
+
+                        <!-- 4B – Date generale exploatație -->
+                        <div class="form-card">
+                            <div class="form-card-header">
+                                <span class="step-badge step-badge-gold" aria-hidden="true">3</span>
+                                <div>
+                                    <h2 class="text-lg font-bold text-tech-green serif leading-tight">Date generale exploatație</h2>
+                                    <p class="text-xs text-slate-500 mt-0.5">Suprafețe și localizare</p>
+                                </div>
+                            </div>
+
+                            <!-- Suprafețe (Mutate sus) -->
+                            <div class="grid sm:grid-cols-2 gap-5 mb-5">
+                                <div>
+                                    <label for="f-sup-tot" class="lbl">Suprafața totală a exploatației (ha) <span class="text-red-500">*</span></label>
+                                    <input type="number" id="f-sup-tot" name="suprafata_totala" class="inp" placeholder="Ex: 45.50" min="0.01" step="0.01">
+                                    <p id="err-sup-tot" class="ferr" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
+                                </div>
+                                <div>
+                                    <label for="f-sup-irig" class="lbl">Suprafața irigată (ha) <span class="text-red-500">*</span></label>
+                                    <input type="number" id="f-sup-irig" name="suprafata_irigata" class="inp" placeholder="0 (dacă nu irigați)" min="0" step="0.01">
+                                    <p id="err-sup-irig" class="ferr" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
+                                </div>
+                            </div>
+
+                            <!-- Locații exploatație (Județ + Localități) -->
+                            <div class="mb-2">
+                                <label class="lbl">Locație exploatație <span class="text-red-500">*</span></label>
+                                <p class="field-note mb-3">Selectați județul și introduceți localitățile/UAT-urile aferente. Folosiți butonul pentru a adăuga alt județ.</p>
+                                <div id="judete-container" class="space-y-3 mb-2"></div>
+                                <button type="button" id="add-judet-btn" class="btn-add">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg> Adaugă alt județ
+                                </button>
+                                <p id="err-judete" class="ferr mt-2" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span>Completați județul și cel puțin o localitate validă.</span></p>
+                            </div>
+                        </div><!-- /date generale -->
+
+                        <!-- 4B – Sectoare -->
+                        <div class="form-card">
+                            <div class="form-card-header">
+                                <span class="step-badge step-badge-gold" aria-hidden="true">4</span>
+                                <div>
+                                    <h2 class="text-lg font-bold text-tech-green serif leading-tight">Sectoarele exploatației</h2>
+                                    <p class="text-xs text-slate-500 mt-0.5">Bifați toate sectoarele pe care le exploatați (se pot bifa mai multe)</p>
+                                </div>
+                            </div>
+
+                            <fieldset>
+                                <legend class="text-sm font-semibold text-slate-700 mb-3">Ce sectoare exploatați? <span class="text-red-500">*</span></legend>
+                                <div class="space-y-2.5">
+                                    <label class="sector-cb" id="lbl-vegetal">
+                                        <input type="checkbox" id="check-vegetal" name="sector_vegetal" value="1">
+                                        <div>
+                                            <span class="font-semibold text-slate-800 text-sm">Sector Vegetal</span>
+                                            <p class="text-xs text-slate-500 mt-0.5">Culturi arabile (grâu, porumb, rapiță, floarea-soarelui etc.) și pajiști permanente</p>
+                                        </div>
+                                    </label>
+                                    <label class="sector-cb" id="lbl-zootehnic">
+                                        <input type="checkbox" id="check-zootehnic" name="sector_zootehnic" value="1">
+                                        <div>
+                                            <span class="font-semibold text-slate-800 text-sm">Sector Zootehnic</span>
+                                            <p class="text-xs text-slate-500 mt-0.5">Creșterea animalelor (bovine, ovine, caprine, porcine, cabaline, păsări etc.)</p>
+                                        </div>
+                                    </label>
+                                    <label class="sector-cb" id="lbl-pomicol">
+                                        <input type="checkbox" id="check-pomicol" name="sector_pomicol" value="1">
+                                        <div>
+                                            <span class="font-semibold text-slate-800 text-sm">Sector Pomicol</span>
+                                            <p class="text-xs text-slate-500 mt-0.5">Plantații pomicole (livezi de măr, prun, nuc, vișin, cireș etc.)</p>
+                                        </div>
+                                    </label>
+                                </div>
+                                <p id="err-sectoare" class="ferr mt-3" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span>Bifați cel puțin un sector al exploatației.</span></p>
+                            </fieldset>
+                        </div><!-- /sectoare -->
+
+                        <!-- ─── 4B.1 Sector Vegetal (hidden) ─── -->
+                        <div id="sector-vegetal" class="form-card hidden">
+                            <div class="form-card-header">
+                                <span class="sub-badge" aria-hidden="true">V</span>
+                                <h3 class="text-base font-bold text-tech-green serif">Sector Vegetal (Culturi arabile și Pajiști)</h3>
+                            </div>
+
+                            <!-- Culturi arabile – repeatable -->
+                            <div class="mb-6">
+                                <label class="lbl">Structura culturilor arabile</label>
+                                <p class="field-note mb-3">Introduceți cultura și suprafața cultivată. Folosiți butonul „+" pentru a adăuga mai multe culturi.</p>
+                                <div id="culturi-container" class="space-y-2 mb-1">
+                                    <div class="rep-row cultura-row">
+                                        <div class="flex-1">
+                                            <input type="text" name="cultura_nume[]" class="inp" placeholder="Cultura (ex: Grâu comun)" list="dl-culturi" aria-label="Cultură">
+                                        </div>
+                                        <div class="w-28">
+                                            <input type="number" name="cultura_ha[]" class="inp" placeholder="ha" min="0.01" step="0.01" aria-label="Suprafața în ha">
+                                        </div>
+                                        <button type="button" class="btn-del remove-cultura hidden" aria-label="Elimină cultură" title="Elimină">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                                        </button>
+                                    </div>
+                                </div>
+                                <button type="button" id="add-cultura-btn" class="btn-add">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+                                    Adaugă altă cultură
+                                </button>
+                                <p id="err-culturi" class="ferr mt-1" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span>Completați cel puțin o cultură cu suprafața aferentă.</span></p>
+                            </div>
+
+                            <!-- Pajisti -->
+                            <div class="divider"></div>
+                            <label class="lbl mb-3 block">Pajiști permanente</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                <div>
+                                    <label for="f-pajisti" class="text-xs font-semibold text-slate-600 mb-1.5 block">Total pajiști (ha)</label>
+                                    <input type="number" id="f-pajisti" name="pajisti_totale" class="inp" placeholder="0.00" min="0" step="0.01">
+                                </div>
+                                <div>
+                                    <label for="f-pasuni" class="text-xs font-semibold text-slate-600 mb-1.5 block">Din care Pășuni (ha)</label>
+                                    <input type="number" id="f-pasuni" name="pasuni" class="inp" placeholder="0.00" min="0" step="0.01">
+                                </div>
+                                <div>
+                                    <label for="f-fanete" class="text-xs font-semibold text-slate-600 mb-1.5 block">Din care Fânețe (ha)</label>
+                                    <input type="number" id="f-fanete" name="fanete" class="inp" placeholder="0.00" min="0" step="0.01">
+                                </div>
+                            </div>
+                            <p class="field-note mt-1.5">Completați 0 în câmpurile care nu se aplică.</p>
+                        </div><!-- /sector vegetal -->
+
+                        <!-- ─── 4B.2 Sector Zootehnic (hidden) ─── -->
+                        <div id="sector-zootehnic" class="form-card hidden">
+                            <div class="form-card-header">
+                                <span class="sub-badge" aria-hidden="true">Z</span>
+                                <h3 class="text-base font-bold text-tech-green serif">Sector Zootehnic (Animale)</h3>
+                            </div>
+
+                            <p class="text-xs text-slate-500 mb-4">Introduceți fiecare grupă de animale separat. <strong class="text-accent-green">Rasa</strong> este critică pentru calculul Sprijinului Cuplat Zootehnic (SCZ).</p>
+
+                            <div id="animale-container" class="space-y-3 mb-2">
+                                <div class="group-card animal-group">
+                                    <div class="grid sm:grid-cols-2 gap-3">
+                                        <div>
+                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">Specie <span class="text-red-500">*</span></label>
+                                            <input type="text" name="animal_specie[]" class="inp" placeholder="Ex: Bovine, Ovine…" list="dl-specii-animale" aria-label="Specia animalelor">
+                                        </div>
+                                        <div>
+                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">
+                                                Rasă
+                                                <span class="imp"><svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>critic SCZ</span>
+                                            </label>
+                                            <input type="text" name="animal_rasa[]" class="inp" placeholder="Ex: Simmental, Merinos…" aria-label="Rasa">
+                                        </div>
+                                        <div>
+                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">Categorie</label>
+                                            <input type="text" name="animal_categorie[]" class="inp" placeholder="Ex: Vaci lapte, Juninci…" list="dl-categorii-animale" aria-label="Categoria">
+                                        </div>
+                                        <div>
+                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">Număr capete <span class="text-red-500">*</span></label>
+                                            <input type="number" name="animal_capete[]" class="inp" placeholder="Ex: 25" min="1" step="1" aria-label="Număr capete">
+                                        </div>
+                                    </div>
+                                    <div class="flex justify-end mt-2.5">
+                                        <button type="button" class="remove-animal btn-del-group hidden" aria-label="Elimină această grupă">
+                                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                                            Elimină grupa
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button type="button" id="add-animal-btn" class="btn-add">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+                                Adaugă altă grupă de animale
+                            </button>
+                            <p id="err-animale" class="ferr mt-2" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span>Completați specia și numărul de capete pentru cel puțin o grupă.</span></p>
+                        </div><!-- /sector zootehnic -->
+
+                        <!-- ─── 4B.3 Sector Pomicol (hidden) ─── -->
+                        <div id="sector-pomicol" class="form-card hidden">
+                            <div class="form-card-header">
+                                <span class="sub-badge" aria-hidden="true">P</span>
+                                <h3 class="text-base font-bold text-tech-green serif">Sector Pomicol (Livezi)</h3>
+                            </div>
+
+                            <p class="text-xs text-slate-500 mb-4">Introduceți fiecare specie pomicolă separat. <strong class="text-accent-green">Vârsta plantației</strong> este determinantă pentru eligibilitatea la subvenții și sprijin cuplat pomicol.</p>
+
+                            <div id="specii-pom-container" class="space-y-3 mb-2">
+                                <div class="group-card specie-pom-group">
+                                    <div class="grid sm:grid-cols-3 gap-3">
+                                        <div>
+                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">Specie pomicolă <span class="text-red-500">*</span></label>
+                                            <input type="text" name="pom_specie[]" class="inp" placeholder="Ex: Măr, Prun, Nuc…" list="dl-specii-pom" aria-label="Specia pomicolă">
+                                        </div>
+                                        <div>
+                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">Suprafață (ha) <span class="text-red-500">*</span></label>
+                                            <input type="number" name="pom_ha[]" class="inp" placeholder="Ex: 2.50" min="0.01" step="0.01" aria-label="Suprafața în ha">
+                                        </div>
+                                        <div>
+                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">
+                                                Anul înființării
+                                                <span class="imp"><svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>eligibilitate</span>
+                                            </label>
+                                            <input type="number" name="pom_an[]" class="inp" placeholder="Ex: 2015" min="1950" max="2026" aria-label="Anul înființării plantației">
+                                        </div>
+                                    </div>
+                                    <p class="text-xs text-slate-400 mt-2.5 leading-relaxed">Subvențiile APIA pe pomicol depind de vârsta plantației, densitate și dacă este pe rod sau în declin.</p>
+                                    <div class="flex justify-end mt-2">
+                                        <button type="button" class="remove-specie-pom btn-del-group hidden" aria-label="Elimină această specie">
+                                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                                            Elimină specia
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button type="button" id="add-specie-pom-btn" class="btn-add">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+                                Adaugă altă specie pomicolă
+                            </button>
+                            <p id="err-specii-pom" class="ferr mt-2" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span>Completați specia și suprafața pentru cel puțin o plantație pomicolă.</span></p>
+                        </div><!-- /sector pomicol -->
+
+                    </div><!-- /bloc-4b -->
+
+
+                    <!-- ══════ PASUL 5 · ACORD + SUBMIT (hidden) ══════ -->
+                    <div id="bloc-5" class="form-card hidden">
+                        <div class="form-card-header">
+                            <span class="step-badge step-badge-check" aria-hidden="true">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                            </span>
+                            <div>
+                                <h2 class="text-lg font-bold text-tech-green serif leading-tight">Acord legal și trimitere</h2>
+                                <p class="text-xs text-slate-500 mt-0.5">Ultimul pas</p>
+                            </div>
+                        </div>
+
+                        <!-- GDPR -->
+                        <div class="mb-6">
+                            <label class="gdpr-wrap" for="f-gdpr">
+                                <input type="checkbox" id="f-gdpr" name="gdpr">
+                                <p class="text-sm text-slate-700 leading-relaxed">
+                                    Sunt de acord cu <strong>prelucrarea datelor cu caracter personal</strong> în scopul realizării și transmiterii evaluării APIA gratuite de către Dr. Ing. Tiberiu Drăghici. Datele nu vor fi utilizate în alte scopuri și nu vor fi transmise terților. <span class="text-red-500">*</span>
+                                </p>
+                            </label>
+                            <p id="err-gdpr" class="ferr mt-2" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span>Acordul dvs. este obligatoriu pentru procesarea cererii.</span></p>
+                        </div>
+
+                        <!-- Submit area -->
+                        <div id="submit-area">
+                            <button type="submit" class="submit-btn">
+                                <svg class="w-5 h-5 inline-block mr-2 -mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                                Generează estimarea gratuită
+                            </button>
+                            <p class="text-xs text-center text-slate-400 mt-3 flex items-center justify-center gap-1.5">
+                                <svg class="w-3.5 h-3.5 shrink-0 text-slate-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+                                Integrarea cu sistemul de analiză este în curs de implementare. Analiza va fi transmisă pe emailul furnizat.
+                            </p>
+                        </div>
+
+                        <!-- Success placeholder -->
+                        <div id="success-placeholder" class="hidden text-center py-6">
+                            <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-tech-green serif mb-2">Formular completat cu succes!</h3>
+                            <p class="text-sm text-slate-600 max-w-md mx-auto mb-5">Integrarea cu sistemul de analiză este în curs de implementare. Între timp, vă rugăm să contactați direct <a href="mailto:drgtiberiu@gmail.com" class="text-accent-green font-semibold hover:underline">drgtiberiu@gmail.com</a>.</p>
+                            <a href="index.html" class="inline-block px-6 py-3 bg-accent-green text-white font-bold rounded-xl text-sm hover:bg-tech-green transition-all">Înapoi la pagina principală</a>
+                        </div>
+                    </div><!-- /bloc 5 -->
+
+                </form>
+
+                <!-- ── DATALISTS (surse autocomplete) ── -->
+                <datalist id="dl-uat"></datalist>
+                <datalist id="dl-culturi">
+                    <option value="Grâu comun"><option value="Grâu dur"><option value="Porumb boabe">
+                    <option value="Floarea-soarelui"><option value="Rapiță"><option value="Orz">
+                    <option value="Orzoaică"><option value="Triticale"><option value="Soia">
+                    <option value="Sfeclă de zahăr"><option value="Cartof"><option value="Fasole boabe">
+                    <option value="Mazăre boabe"><option value="Secară"><option value="Ovăz">
+                    <option value="Muștar"><option value="In pentru fibre"><option value="Cânepă">
+                    <option value="Lucernă"><option value="Trifoi"><option value="Sorg"><option value="Hrișcă">
+                </datalist>
+                <datalist id="dl-specii-animale">
+                    <option value="Bovine"><option value="Ovine"><option value="Caprine">
+                    <option value="Porcine"><option value="Cabaline"><option value="Asinini">
+                    <option value="Păsări – găini ouătoare"><option value="Păsări – broiler">
+                    <option value="Curcani"><option value="Rațe"><option value="Gâște">
+                    <option value="Iepuri"><option value="Albine (familii)">
+                </datalist>
+                <datalist id="dl-categorii-animale">
+                    <option value="Vaci lapte"><option value="Vaci carne"><option value="Juninci">
+                    <option value="Tineret bovin – masculi"><option value="Tineret bovin – femele">
+                    <option value="Tăurași la îngrășat"><option value="Oi mame"><option value="Miei">
+                    <option value="Berbeci"><option value="Batali"><option value="Capre mame">
+                    <option value="Iezi"><option value="Scroafe"><option value="Porci la îngrășat">
+                    <option value="Purcei"><option value="Cabaline adulte"><option value="Mânji">
+                </datalist>
+                <datalist id="dl-specii-pom">
+                    <option value="Măr"><option value="Prun"><option value="Nuc"><option value="Vișin">
+                    <option value="Cireș"><option value="Piersic"><option value="Cais"><option value="Păr">
+                    <option value="Gutui"><option value="Afin"><option value="Zmeur"><option value="Coacăz negru">
+                    <option value="Agriș"><option value="Alun"><option value="Castan comestibil">
+                    <option value="Kiwi"><option value="Smochin"><option value="Scoruș">
+                </datalist>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+    <footer class="py-10 border-t border-emerald-100 bg-organic-beige">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center space-x-2">
+                <div class="w-7 h-7 bg-accent-green rounded-full flex items-center justify-center text-white font-bold text-xs" aria-hidden="true">TD</div>
+                <p class="text-tech-green font-bold text-sm">Dr. Ing. Tiberiu Drăghici</p>
+            </div>
+            <p class="text-xs text-slate-400">© <time datetime="2026">2026</time> · Specialist în agricultură · Sibiu, România · Toate drepturile rezervate.</p>
+            <div class="flex space-x-4 text-xs text-slate-400">
+                <a href="mailto:drgtiberiu@gmail.com" class="hover:text-accent-green transition-colors">drgtiberiu@gmail.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GoatCounter Analytics -->
+    <script data-goatcounter="https://sitepersonal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <!-- Date UAT SIRUTA S1 2026 — async: nu blochează randarea paginii -->
+    <script src="siruta_uats.js" async></script>
+
+    <script>
+    // ═══════════════════════════════════════════════════════
+    //  CONSTANTS
+    // ═══════════════════════════════════════════════════════
+    const MAX_MB = 25;
+
+    const JUDETE = [
+        'Alba','Arad','Argeș','Bacău','Bihor','Bistrița-Năsăud','Botoșani',
+        'Brăila','Brașov','București','Buzău','Caraș-Severin','Călărași','Cluj','Constanța',
+        'Covasna','Dâmbovița','Dolj','Galați','Giurgiu','Gorj','Harghita',
+        'Hunedoara','Ialomița','Iași','Ilfov','Maramureș','Mehedinți','Mureș',
+        'Neamț','Olt','Prahova','Sălaj','Satu Mare','Sibiu','Suceava',
+        'Teleorman','Timiș','Tulcea','Vâlcea','Vaslui','Vrancea'
+    ];
+    // Datele UAT se citesc din window.SIRUTA_UAT_DATA (setat de siruta_uats.js, încărcat async)
+    // La momentul în care utilizatorul ajunge la câmpul de localitate, fișierul e deja executat.
+
+    function judeteOpts() {
+        return '<option value="">-- Selectați județul --</option>' +
+            JUDETE.map(j => `<option value="${j}">${j}</option>`).join('');
+    }
+
+    // ═══════════════════════════════════════════════════════
+    //  UTILITIES
+    // ═══════════════════════════════════════════════════════
+    let activePath = null;
+
+    function showEl(el) {
+        el.classList.remove('hidden');
+        void el.offsetWidth;
+        el.classList.add('reveal');
+        el.addEventListener('animationend', () => el.classList.remove('reveal'), { once: true });
+    }
+    function hideEl(el) { el.classList.add('hidden'); }
+
+    function showErr(id, msg) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        const sp = el.querySelector('span');
+        if (sp && msg) sp.textContent = msg;
+        el.classList.add('show');
+        el.style.display = 'flex';
+    }
+    function hideErr(id) {
+        const el = document.getElementById(id);
+        if (el) { el.classList.remove('show'); el.style.display = ''; }
+    }
+
+    function setInpErr(el, on) {
+        el.classList.toggle('err', on);
+        if (on) el.setAttribute('aria-invalid', 'true');
+        else    el.removeAttribute('aria-invalid');
+    }
+
+    function fmtSize(bytes) {
+        return bytes < 1048576
+            ? (bytes / 1024).toFixed(0) + ' KB'
+            : (bytes / 1048576).toFixed(2) + ' MB';
+    }
+
+    function isEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()); }
+    function isPhone(v) { return /^(\+40|0040|0)[0-9]{9}$/.test(v.replace(/\s/g, '')); }
+
+    // Validate a single field and show/hide its error
+    function chk(inputEl, errId, test, msg) {
+        const ok = test();
+        setInpErr(inputEl, !ok);
+        ok ? hideErr(errId) : showErr(errId, msg);
+        return ok;
+    }
+
+    // ═══════════════════════════════════════════════════════
+    //  DA / NU TOGGLE
+    // ═══════════════════════════════════════════════════════
+    const btnDA   = document.getElementById('btn-da');
+    const btnNU   = document.getElementById('btn-nu');
+    const bloc4A  = document.getElementById('bloc-4a');
+    const bloc4B  = document.getElementById('bloc-4b');
+    const bloc5   = document.getElementById('bloc-5');
+
+    function selectPath(path) {
+        activePath = path;
+        hideErr('err-path');
+
+        btnDA.classList.toggle('active', path === 'DA');
+        btnNU.classList.toggle('active', path === 'NU');
+        btnDA.setAttribute('aria-pressed', String(path === 'DA'));
+        btnNU.setAttribute('aria-pressed', String(path === 'NU'));
+
+        if (path === 'DA') { showEl(bloc4A); hideEl(bloc4B); }
+        else               { hideEl(bloc4A); showEl(bloc4B); }
+
+        if (bloc5.classList.contains('hidden')) showEl(bloc5);
+
+        const target = path === 'DA' ? bloc4A : bloc4B;
+        setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 220);
+    }
+
+    btnDA.addEventListener('click', () => selectPath('DA'));
+    btnNU.addEventListener('click', () => selectPath('NU'));
+
+    // ═══════════════════════════════════════════════════════
+    //  SECTOR CHECKBOXES
+    // ═══════════════════════════════════════════════════════
+    function wireSector(cbId, lblId, sectionId) {
+        const cb  = document.getElementById(cbId);
+        const lbl = document.getElementById(lblId);
+        const sec = document.getElementById(sectionId);
+        cb.addEventListener('change', function () {
+            lbl.classList.toggle('checked', this.checked);
+            this.checked ? showEl(sec) : hideEl(sec);
+            if (this.checked) hideErr('err-sectoare');
+        });
+    }
+    wireSector('check-vegetal',   'lbl-vegetal',   'sector-vegetal');
+    wireSector('check-zootehnic', 'lbl-zootehnic', 'sector-zootehnic');
+    wireSector('check-pomicol',   'lbl-pomicol',   'sector-pomicol');
+
+    // ═══════════════════════════════════════════════════════
+    //  REPEATABLE ROWS — helpers
+    // ═══════════════════════════════════════════════════════
+    function refreshDelBtns(container, rowSel, btnSel) {
+        const rows = container.querySelectorAll(rowSel);
+        rows.forEach(r => {
+            const b = r.querySelector(btnSel);
+            if (b) b.classList.toggle('hidden', rows.length === 1);
+        });
+    }
+
+    // ── Județe / Locații ──
+    const judeteContainer = document.getElementById('judete-container');
+
+    function localitateRowHTML() {
+        return `<div class="flex gap-2 items-start loc-row mb-2">
+            <div class="flex-1 relative">
+                <input type="text" name="localitate[]" class="inp w-full loc-input"
+                       placeholder="Tastați pentru a căuta (ex: Avrig, Șelimbăr)..."
+                       autocomplete="off" aria-autocomplete="list" aria-haspopup="listbox">
+                <ul class="ac-list hidden absolute left-0 right-0 z-50 bg-white rounded-xl overflow-y-auto"
+                    style="top:calc(100% + 3px);max-height:210px;border:1.5px solid #2d5a27;box-shadow:0 6px 20px rgba(27,48,34,0.14);"
+                    role="listbox"></ul>
+            </div>
+            <button type="button" class="btn-del remove-loc hidden" style="flex-shrink:0"
+                    aria-label="Elimină localitatea" title="Elimină">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+        </div>`;
+    }
+
+    function judetGroupHTML() {
+        return `<div class="group-card judet-group">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                <div class="w-full sm:w-1/2">
+                    <label class="text-xs font-semibold text-slate-600 mb-1.5 block">Județ <span class="text-red-500">*</span></label>
+                    <select name="judet[]" class="inp judet-select" aria-label="Județ">${judeteOpts()}</select>
+                </div>
+                <button type="button" class="remove-judet btn-del-group hidden mt-2 sm:mt-0" aria-label="Elimină județul">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg> Elimină județ
+                </button>
+            </div>
+            <div class="pl-3 border-l-2 border-emerald-100 space-y-1">
+                <label class="text-xs font-semibold text-slate-600 block mb-2">Localități (UAT) în acest județ <span class="text-red-500">*</span></label>
+                <div class="loc-container">${localitateRowHTML()}</div>
+                <button type="button" class="btn-add text-xs mt-1 add-loc-btn">
+                    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg> Adaugă altă localitate
+                </button>
+            </div>
+        </div>`;
+    }
+
+    function refreshJudetDel() { const gs = judeteContainer.querySelectorAll('.judet-group'); gs.forEach(g => { const b = g.querySelector('.remove-judet'); if(b) b.classList.toggle('hidden', gs.length === 1); }); }
+    function refreshLocDel(container) { const rows = container.querySelectorAll('.loc-row'); rows.forEach(r => { const b = r.querySelector('.remove-loc'); if(b) b.classList.toggle('hidden', rows.length === 1); }); }
+
+    // Încărcare inițială
+    const initialWrap = document.createElement('div');
+    initialWrap.innerHTML = judetGroupHTML();
+    judeteContainer.appendChild(initialWrap.firstElementChild);
+    refreshJudetDel();
+    refreshLocDel(judeteContainer.querySelector('.loc-container'));
+
+    judeteContainer.addEventListener('click', (e) => {
+        const addLocBtn = e.target.closest('.add-loc-btn');
+        if (addLocBtn) {
+            const locContainer = addLocBtn.previousElementSibling;
+            const wrap = document.createElement('div');
+            wrap.innerHTML = localitateRowHTML();
+            locContainer.appendChild(wrap.firstElementChild);
+            refreshLocDel(locContainer);
+            return;
+        }
+        const removeLocBtn = e.target.closest('.remove-loc');
+        if (removeLocBtn) {
+            const locContainer = removeLocBtn.closest('.loc-container');
+            removeLocBtn.closest('.loc-row').remove();
+            refreshLocDel(locContainer);
+            return;
+        }
+        const removeJudetBtn = e.target.closest('.remove-judet');
+        if (removeJudetBtn) { removeJudetBtn.closest('.judet-group').remove(); refreshJudetDel(); }
+    });
+
+    document.getElementById('add-judet-btn').addEventListener('click', () => {
+        const wrap = document.createElement('div');
+        wrap.innerHTML = judetGroupHTML();
+        judeteContainer.appendChild(wrap.firstElementChild);
+        refreshJudetDel();
+        refreshLocDel(judeteContainer.lastElementChild.querySelector('.loc-container'));
+    });
+
+    // ── Custom autocomplete pentru câmpurile de localitate ──────────────────
+
+    // Normalizare pentru search: ignoră diacritice + lowercase
+    // Permite căutare cu sau fără diacritice (ex: "fagara" → "Făgăraș")
+    function normSearch(s) {
+        return s.toLowerCase()
+            .replace(/[ăâ]/g, 'a')
+            .replace(/[îi]/g, 'i')
+            .replace(/[șşṣ]/g, 's')
+            .replace(/[țţṭ]/g, 't');
+    }
+
+    function fillDropdown(input, county, query) {
+        const ul = input.nextElementSibling; // ul.ac-list este direct după input
+        const uatData = window.SIRUTA_UAT_DATA || {};
+        if (!uatData[county] || uatData[county].length === 0) {
+            ul.classList.add('hidden');
+            return;
+        }
+
+        const options = uatData[county];
+        const qn = normSearch(query.trim());
+
+        // Primele 12 UAT-uri la focus gol; altfel filtrare substring normalizat
+        const hits = qn.length === 0
+            ? options.slice(0, 12)
+            : options.filter(o => normSearch(o).includes(qn)).slice(0, 12);
+
+        ul.innerHTML = '';
+
+        if (hits.length === 0 && qn.length > 0) {
+            const li = document.createElement('li');
+            li.className = 'px-3 py-2 text-xs text-slate-400 italic select-none';
+            li.textContent = 'Niciun rezultat pentru „' + query.trim() + '"';
+            ul.appendChild(li);
+            ul.classList.remove('hidden');
+            return;
+        }
+
+        if (hits.length === 0) { ul.classList.add('hidden'); return; }
+
+        hits.forEach(uat => {
+            const li = document.createElement('li');
+            li.className = 'px-3 py-2 text-sm cursor-pointer hover:bg-emerald-50 border-b border-emerald-50/60 last:border-0 leading-snug';
+            li.setAttribute('role', 'option');
+            li.dataset.value = uat;
+
+            // Highlight substring (pe string normalizat, aplicat pe original)
+            if (qn.length > 0) {
+                const ln = normSearch(uat);
+                const idx = ln.indexOf(qn);
+                if (idx >= 0) {
+                    const mark = document.createElement('mark');
+                    mark.style.cssText = 'background:rgba(45,90,39,0.13);color:#1b3022;border-radius:2px;font-weight:700;';
+                    mark.textContent = uat.slice(idx, idx + qn.length);
+                    li.append(
+                        document.createTextNode(uat.slice(0, idx)),
+                        mark,
+                        document.createTextNode(uat.slice(idx + qn.length))
+                    );
+                } else {
+                    li.textContent = uat;
+                }
+            } else {
+                li.textContent = uat;
+            }
+
+            ul.appendChild(li);
+        });
+
+        ul.classList.remove('hidden');
+    }
+
+    function closeAllAc() {
+        document.querySelectorAll('.ac-list').forEach(ul => ul.classList.add('hidden'));
+    }
+
+    // Focus pe loc-input → arată primele 12 UAT-uri ale județului selectat
+    judeteContainer.addEventListener('focusin', e => {
+        if (!e.target.classList.contains('loc-input')) return;
+        const county = e.target.closest('.judet-group').querySelector('.judet-select').value;
+        if (!county) return;
+        fillDropdown(e.target, county, e.target.value);
+    });
+
+    // Tastare → filtrare live
+    judeteContainer.addEventListener('input', e => {
+        if (!e.target.classList.contains('loc-input')) return;
+        const county = e.target.closest('.judet-group').querySelector('.judet-select').value;
+        if (!county) return;
+        fillDropdown(e.target, county, e.target.value);
+    });
+
+    // Blur → închide dropdown după un mic delay (permite click pe element)
+    judeteContainer.addEventListener('focusout', e => {
+        if (!e.target.classList.contains('loc-input')) return;
+        setTimeout(closeAllAc, 160);
+    });
+
+    // Clic pe opțiune din dropdown → populează inputul
+    judeteContainer.addEventListener('mousedown', e => {
+        const li = e.target.closest('li[role="option"]');
+        if (!li || !li.dataset.value) return;
+        e.preventDefault(); // previne blur înainte de a citi valoarea
+        const input = li.closest('.relative').querySelector('.loc-input');
+        input.value = li.dataset.value;
+        li.closest('.ac-list').classList.add('hidden');
+        hideErr('err-judete');
+    });
+
+    // Schimbare județ → golește câmpurile de localitate și închide dropdown
+    document.addEventListener('change', e => {
+        if (!e.target.classList.contains('judet-select')) return;
+        e.target.closest('.judet-group').querySelectorAll('.loc-input').forEach(inp => {
+            inp.value = '';
+        });
+        closeAllAc();
+    });
+
+    // ESC → închide dropdown
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') closeAllAc();
+    });
+
+    // Clic în afara unui loc-row → închide dropdown
+    document.addEventListener('click', e => {
+        if (!e.target.closest('.loc-row')) closeAllAc();
+    });
+
+
+    // ── Culturi arabile ──
+    const culturiContainer = document.getElementById('culturi-container');
+    document.getElementById('add-cultura-btn').addEventListener('click', () => {
+        const div = document.createElement('div');
+        div.className = 'rep-row cultura-row';
+        div.innerHTML = `
+            <div class="flex-1"><input type="text" name="cultura_nume[]" class="inp" placeholder="Cultura (ex: Porumb)" list="dl-culturi" aria-label="Cultură"></div>
+            <div class="w-28"><input type="number" name="cultura_ha[]" class="inp" placeholder="ha" min="0.01" step="0.01" aria-label="ha"></div>
+            <button type="button" class="btn-del remove-cultura" aria-label="Elimină cultură" title="Elimină">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>`;
+        div.querySelector('.remove-cultura').addEventListener('click', () => {
+            div.remove();
+            refreshDelBtns(culturiContainer, '.cultura-row', '.remove-cultura');
+        });
+        culturiContainer.appendChild(div);
+        refreshDelBtns(culturiContainer, '.cultura-row', '.remove-cultura');
+    });
+
+    // ── Animale ──
+    const animaleContainer = document.getElementById('animale-container');
+    function animalGroupHTML() {
+        return `<div class="group-card animal-group">
+            <div class="grid sm:grid-cols-2 gap-3">
+                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Specie <span class="text-red-500">*</span></label>
+                    <input type="text" name="animal_specie[]" class="inp" placeholder="Ex: Bovine, Ovine…" list="dl-specii-animale" aria-label="Specia"></div>
+                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Rasă <span class="imp" style="display:inline-flex"><svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>critic SCZ</span></label>
+                    <input type="text" name="animal_rasa[]" class="inp" placeholder="Ex: Simmental, Merinos…" aria-label="Rasa"></div>
+                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Categorie</label>
+                    <input type="text" name="animal_categorie[]" class="inp" placeholder="Ex: Vaci lapte, Juninci…" list="dl-categorii-animale" aria-label="Categorie"></div>
+                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Număr capete <span class="text-red-500">*</span></label>
+                    <input type="number" name="animal_capete[]" class="inp" placeholder="Ex: 25" min="1" step="1" aria-label="Nr capete"></div>
+            </div>
+            <div class="flex justify-end mt-2.5">
+                <button type="button" class="remove-animal btn-del-group" aria-label="Elimină grupa">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                    Elimină grupa
+                </button>
+            </div></div>`;
+    }
+    function refreshAnimalDel() {
+        const gs = animaleContainer.querySelectorAll('.animal-group');
+        gs.forEach(g => { const b = g.querySelector('.remove-animal'); if(b) b.classList.toggle('hidden', gs.length === 1); });
+    }
+    document.getElementById('add-animal-btn').addEventListener('click', () => {
+        const wrap = document.createElement('div');
+        wrap.innerHTML = animalGroupHTML();
+        const grp = wrap.firstElementChild;
+        grp.querySelector('.remove-animal').addEventListener('click', () => { grp.remove(); refreshAnimalDel(); });
+        animaleContainer.appendChild(grp);
+        refreshAnimalDel();
+    });
+
+    // ── Specii pomicole ──
+    const speciiPomContainer = document.getElementById('specii-pom-container');
+    function speciePomHTML() {
+        return `<div class="group-card specie-pom-group">
+            <div class="grid sm:grid-cols-3 gap-3">
+                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Specie pomicolă <span class="text-red-500">*</span></label>
+                    <input type="text" name="pom_specie[]" class="inp" placeholder="Ex: Cireș, Piersic…" list="dl-specii-pom" aria-label="Specia pomicolă"></div>
+                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Suprafață (ha) <span class="text-red-500">*</span></label>
+                    <input type="number" name="pom_ha[]" class="inp" placeholder="Ex: 1.20" min="0.01" step="0.01" aria-label="ha"></div>
+                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Anul înființării <span class="imp" style="display:inline-flex"><svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>eligibilitate</span></label>
+                    <input type="number" name="pom_an[]" class="inp" placeholder="Ex: 2010" min="1950" max="2026" aria-label="Anul înființării"></div>
+            </div>
+            <p class="text-xs text-slate-400 mt-2.5 leading-relaxed">Subvențiile pe pomicol depind de vârsta plantației, densitate și dacă este pe rod sau în declin.</p>
+            <div class="flex justify-end mt-2">
+                <button type="button" class="remove-specie-pom btn-del-group" aria-label="Elimină specia">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                    Elimină specia
+                </button>
+            </div></div>`;
+    }
+    function refreshPomDel() {
+        const gs = speciiPomContainer.querySelectorAll('.specie-pom-group');
+        gs.forEach(g => { const b = g.querySelector('.remove-specie-pom'); if(b) b.classList.toggle('hidden', gs.length === 1); });
+    }
+    document.getElementById('add-specie-pom-btn').addEventListener('click', () => {
+        const wrap = document.createElement('div');
+        wrap.innerHTML = speciePomHTML();
+        const grp = wrap.firstElementChild;
+        grp.querySelector('.remove-specie-pom').addEventListener('click', () => { grp.remove(); refreshPomDel(); });
+        speciiPomContainer.appendChild(grp);
+        refreshPomDel();
+    });
+
+    // ═══════════════════════════════════════════════════════
+    //  FILE UPLOAD
+    // ═══════════════════════════════════════════════════════
+    const uploadInput  = document.getElementById('f-upload');
+    const uploadZone   = document.getElementById('upload-zone');
+
+    function applyFile(file) {
+        if (!file) return;
+        if (!file.name.toLowerCase().endsWith('.pdf') && file.type !== 'application/pdf') {
+            setInpErr(uploadInput, true);
+            showErr('err-upload', 'Doar fișiere PDF sunt acceptate.');
+            uploadInput.value = '';
+            return;
+        }
+        if (file.size > MAX_MB * 1024 * 1024) {
+            setInpErr(uploadInput, true);
+            showErr('err-upload', `Fișierul depășește limita de ${MAX_MB} MB. Comprimați PDF-ul înainte de upload.`);
+            uploadInput.value = '';
+            return;
+        }
+        setInpErr(uploadInput, false);
+        hideErr('err-upload');
+        document.getElementById('upload-name').textContent = file.name;
+        document.getElementById('upload-size').textContent = fmtSize(file.size);
+        document.getElementById('upload-placeholder').classList.add('hidden');
+        document.getElementById('upload-preview').classList.remove('hidden');
+        uploadZone.classList.add('has-file');
+    }
+
+    uploadInput.addEventListener('change', e => applyFile(e.target.files[0]));
+
+    uploadZone.addEventListener('dragover',  e => { e.preventDefault(); uploadZone.classList.add('drag-over'); });
+    uploadZone.addEventListener('dragleave', ()=> uploadZone.classList.remove('drag-over'));
+    uploadZone.addEventListener('drop', e => {
+        e.preventDefault();
+        uploadZone.classList.remove('drag-over');
+        const file = e.dataTransfer.files[0];
+        if (file) {
+            try { const dt = new DataTransfer(); dt.items.add(file); uploadInput.files = dt.files; } catch(_){}
+            applyFile(file);
+        }
+    });
+    uploadZone.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); uploadInput.click(); } });
+
+    // ═══════════════════════════════════════════════════════
+    //  LIVE BLUR VALIDATION
+    // ═══════════════════════════════════════════════════════
+    function liveVal(id, errId, test, msg) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        const run = () => { if (el.value.trim() !== '' || el.classList.contains('err')) chk(el, errId, test, msg); };
+        el.addEventListener('blur', run);
+        el.addEventListener('input', run);
+    }
+
+    liveVal('f-nume',     'err-nume',     () => document.getElementById('f-nume').value.trim().length >= 2, 'Introduceți un nume de cel puțin 2 caractere.');
+    liveVal('f-prenume',  'err-prenume',  () => document.getElementById('f-prenume').value.trim().length >= 2, 'Introduceți un prenume de cel puțin 2 caractere.');
+    liveVal('f-telefon',  'err-telefon',  () => isPhone(document.getElementById('f-telefon').value), 'Introduceți un număr de telefon valid (ex: 0724 000 000).');
+    liveVal('f-email',    'err-email',    () => isEmail(document.getElementById('f-email').value), 'Introduceți o adresă de email validă.');
+    liveVal('f-varsta',   'err-varsta',   () => { const v = parseInt(document.getElementById('f-varsta').value); return v >= 18 && v <= 100; }, 'Vârsta trebuie să fie cuprinsă între 18 și 100 de ani.');
+    liveVal('f-sup-tot',  'err-sup-tot',  () => parseFloat(document.getElementById('f-sup-tot').value) > 0, 'Introduceți suprafața totală (> 0 ha).');
+    liveVal('f-sup-irig', 'err-sup-irig', () => { const v = parseFloat(document.getElementById('f-sup-irig').value); return !isNaN(v) && v >= 0; }, 'Introduceți suprafața irigată (0 dacă nu irigați).');
+
+    ['f-forma-org', 'f-eco'].forEach(id => {
+        const el = document.getElementById(id);
+        el.addEventListener('change', () => chk(el, 'err-' + id.replace('f-',''), () => el.value !== '', 'Selectați o opțiune.'));
+    });
+
+    // ═══════════════════════════════════════════════════════
+    //  FULL VALIDATION ON SUBMIT
+    // ═══════════════════════════════════════════════════════
+    function runValidation() {
+        let ok = true;
+        const g = id => document.getElementById(id);
+
+        // ── Bloc 1 ──
+        if (!chk(g('f-nume'),      'err-nume',      () => g('f-nume').value.trim().length >= 2,      'Introduceți un nume de cel puțin 2 caractere.'))       ok = false;
+        if (!chk(g('f-prenume'),   'err-prenume',   () => g('f-prenume').value.trim().length >= 2,   'Introduceți un prenume de cel puțin 2 caractere.'))    ok = false;
+        if (!chk(g('f-telefon'),   'err-telefon',   () => isPhone(g('f-telefon').value),             'Introduceți un număr de telefon valid.'))               ok = false;
+        if (!chk(g('f-email'),     'err-email',     () => isEmail(g('f-email').value),               'Introduceți o adresă de email validă.'))                ok = false;
+        const age = parseInt(g('f-varsta').value);
+        if (!chk(g('f-varsta'),    'err-varsta',    () => age >= 18 && age <= 100,                   'Vârsta trebuie să fie între 18 și 100 de ani.'))        ok = false;
+        if (!chk(g('f-forma-org'), 'err-forma-org', () => g('f-forma-org').value !== '',             'Selectați forma de organizare.'))                       ok = false;
+        if (!chk(g('f-eco'),       'err-eco',       () => g('f-eco').value !== '',                   'Selectați tipul de agricultură.'))                      ok = false;
+
+        // ── Trigger ──
+        if (!activePath) { showErr('err-path'); ok = false; }
+        else              hideErr('err-path');
+
+        // ── 4A ──
+        if (activePath === 'DA') {
+            const hasFile = uploadInput.files && uploadInput.files.length > 0;
+            if (!hasFile) { setInpErr(uploadInput, true); showErr('err-upload', 'Vă rugăm să încărcați cererea APIA în format PDF.'); ok = false; }
+        }
+
+        // ── 4B ──
+        if (activePath === 'NU') {
+            // Locații (Județ + Localități)
+            let anyLoc = false; let allValid = true;
+            judeteContainer.querySelectorAll('.judet-group').forEach(grp => {
+                const j = grp.querySelector('.judet-select');
+                if (j && j.value !== '') {
+                    let groupHasLoc = false;
+                    grp.querySelectorAll('.loc-input').forEach(l => {
+                        if (l.value.trim().length >= 2) { groupHasLoc = true; anyLoc = true; }
+                    });
+                    if (!groupHasLoc) allValid = false;
+                }
+            });
+            if (!anyLoc || !allValid) { showErr('err-judete', 'Completați județul și cel puțin o localitate validă.'); ok = false; } else hideErr('err-judete');
+
+            // Sectoare
+            const cbV = g('check-vegetal'), cbZ = g('check-zootehnic'), cbP = g('check-pomicol');
+            if (!cbV.checked && !cbZ.checked && !cbP.checked) { showErr('err-sectoare'); ok = false; } else hideErr('err-sectoare');
+
+            // Sector vegetal
+            if (cbV.checked) {
+                let anyV = false;
+                culturiContainer.querySelectorAll('.cultura-row').forEach(r => {
+                    const n = r.querySelector('input[name="cultura_nume[]"]');
+                    const h = r.querySelector('input[name="cultura_ha[]"]');
+                    if (n && n.value.trim() && h && parseFloat(h.value) > 0) anyV = true;
+                });
+                if (!anyV) { showErr('err-culturi'); ok = false; } else hideErr('err-culturi');
+            }
+
+            // Sector zootehnic
+            if (cbZ.checked) {
+                let anyZ = false;
+                animaleContainer.querySelectorAll('.animal-group').forEach(grp => {
+                    const sp  = grp.querySelector('input[name="animal_specie[]"]');
+                    const cap = grp.querySelector('input[name="animal_capete[]"]');
+                    if (sp && sp.value.trim() && cap && parseInt(cap.value) >= 1) anyZ = true;
+                });
+                if (!anyZ) { showErr('err-animale'); ok = false; } else hideErr('err-animale');
+            }
+
+            // Sector pomicol
+            if (cbP.checked) {
+                let anyP = false;
+                speciiPomContainer.querySelectorAll('.specie-pom-group').forEach(grp => {
+                    const sp = grp.querySelector('input[name="pom_specie[]"]');
+                    const ha = grp.querySelector('input[name="pom_ha[]"]');
+                    if (sp && sp.value.trim() && ha && parseFloat(ha.value) > 0) anyP = true;
+                });
+                if (!anyP) { showErr('err-specii-pom'); ok = false; } else hideErr('err-specii-pom');
+            }
+        }
+
+        // ── GDPR ──
+        if (!g('f-gdpr').checked) { showErr('err-gdpr'); ok = false; } else hideErr('err-gdpr');
+
+        return ok;
+    }
+
+    // ═══════════════════════════════════════════════════════
+    //  FORM SUBMIT
+    // ═══════════════════════════════════════════════════════
+    document.getElementById('apia-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        if (!runValidation()) {
+            setTimeout(() => {
+                const firstErr = document.querySelector('.ferr.show, .ferr[style*="flex"]');
+                if (firstErr) firstErr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 80);
+            return;
+        }
+        // Validation passed — show placeholder (backend not yet connected)
+        document.getElementById('submit-area').classList.add('hidden');
+        const ph = document.getElementById('success-placeholder');
+        ph.classList.remove('hidden');
+        setTimeout(() => ph.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+    });
+
+    // ═══════════════════════════════════════════════════════
+    //  MOBILE MENU
+    // ═══════════════════════════════════════════════════════
+    const mobileBtn  = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+        const hidden = mobileMenu.classList.toggle('hidden');
+        mobileBtn.setAttribute('aria-expanded', String(!hidden));
+        mobileBtn.setAttribute('aria-label', hidden ? 'Deschide meniu' : 'Închide meniu');
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileBtn.setAttribute('aria-expanded', 'false');
+        mobileBtn.setAttribute('aria-label', 'Deschide meniu');
+    }));
+
+    // ═══════════════════════════════════════════════════════
+    //  FADE-UP OBSERVER
+    // ═══════════════════════════════════════════════════════
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+            if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+        });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>

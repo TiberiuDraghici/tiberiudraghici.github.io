@@ -391,15 +391,17 @@
             </div>
             <div class="absolute -right-4 -top-4 w-48 h-48 md:w-96 md:h-96 bg-accent-green/20 rounded-full blur-3xl" aria-hidden="true"></div>
             <div class="max-w-3xl mx-auto px-6 relative z-10 text-center">
-                <span class="inline-block px-3 py-1 bg-white/10 text-emerald-200 text-xs font-bold uppercase tracking-widest rounded-full mb-5 border border-white/20">
-                    Evaluare gratuită · APIA 2025
-                </span>
                 <h1 class="text-3xl md:text-5xl font-bold text-white mb-5 leading-tight serif">
-                    Formular de evaluare <em class="text-emerald-400 not-italic">subvenții APIA</em>
+                    Evaluare personalizată a <em class="text-emerald-400 not-italic">subvenției APIA</em>
                 </h1>
                 <p class="text-base md:text-lg text-emerald-50/80 max-w-2xl mx-auto">
                     Completați formularul de mai jos și veți primi o analiză personalizată a schemelor de sprijin pentru care sunteți eligibil (eco-scheme, sprijin cuplat, CIS-YF și altele).
                 </p>
+            <span class="inline-flex items-center gap-2 px-5 py-2 bg-white/10 border border-white/25 rounded-full mb-5">
+                    <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                    <span class="text-xs font-bold uppercase tracking-widest text-emerald-200">Această evaluare  este <strong class="text-white">100% GRATUITĂ</strong></span>
+                    <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            </span>
             </div>
         </header>
 
@@ -453,7 +455,7 @@
                                     </span>
                                 </label>
                                 <input type="email" id="f-email" name="email" class="inp" placeholder="email@domeniu.ro" autocomplete="email">
-                                <p class="field-note">Analiza de eficiență va fi transmisă pe această adresă.</p>
+                                <p class="field-note">Rezultatul îl veți primi pe această adresa de email!</p>
                                 <p id="err-email" class="ferr" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
                             </div>
 
@@ -502,7 +504,7 @@
                             <span class="step-badge" aria-hidden="true">2</span>
                             <div>
                                 <h2 class="text-lg font-bold text-tech-green serif leading-tight">Cerere anterioară APIA</h2>
-                                <p class="text-xs text-slate-500 mt-0.5">Răspunsul dvs. determină ce informații vă solicităm în continuare</p>
+                                <p class="text-xs text-slate-500 mt-0.5">Răspunsul dumneavoastră determină ce informații vă solicităm în continuare</p>
                             </div>
                         </div>
 
@@ -563,6 +565,18 @@
                             </div>
                         </div>
                         <p id="err-upload" class="ferr mt-2" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
+
+                        <!-- Alternativă: fără fișier PDF → completare manuală -->
+                        <div class="mt-5 pt-4 border-t border-slate-100">
+                            <button type="button" id="btn-no-pdf"
+                                    class="w-full flex items-center justify-center gap-2.5 px-4 py-3 text-sm font-semibold text-slate-500 border-2 border-dashed border-slate-200 rounded-xl hover:border-accent-green hover:text-accent-green transition-all bg-slate-50/40">
+                                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+                                Nu am un fișier PDF — completez manual datele exploatației
+                            </button>
+                            <p class="text-xs text-slate-400 text-center mt-2 leading-relaxed px-2">
+                                Dacă nu aveți la îndemână cererea APIA din campania anterioară, puteți introduce manual datele exploatației în pasul următor. Analiza va fi la fel de completă.
+                            </p>
+                        </div>
                     </div><!-- /bloc 4A -->
 
 
@@ -580,7 +594,7 @@
                             </div>
 
                             <!-- Suprafețe (Mutate sus) -->
-                            <div class="grid sm:grid-cols-2 gap-5 mb-5">
+                            <div class="grid sm:grid-cols-2 gap-5 mb-3">
                                 <div>
                                     <label for="f-sup-tot" class="lbl">Suprafața totală a exploatației (ha) <span class="text-red-500">*</span></label>
                                     <input type="number" id="f-sup-tot" name="suprafata_totala" class="inp" placeholder="Ex: 45.50" min="0.01" step="0.01">
@@ -592,11 +606,13 @@
                                     <p id="err-sup-irig" class="ferr" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
                                 </div>
                             </div>
+                            <!-- Eroare suprafață depășită — apare aici, lângă câmpul de suprafață totală -->
+                            <p id="err-suma-culturi" class="ferr mb-4" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span></span></p>
 
                             <!-- Locații exploatație (Județ + Localități) -->
                             <div class="mb-2">
                                 <label class="lbl">Locație exploatație <span class="text-red-500">*</span></label>
-                                <p class="field-note mb-3">Selectați județul și introduceți localitățile/UAT-urile aferente. Folosiți butonul pentru a adăuga alt județ.</p>
+                                <p class="field-note mb-3">Selectați județul și introduceți localitățile/UAT-urile aferente. Daca exploatația dumneavoastră se întinde pe mai multe județe, folosiți butonul pentru a adăuga alt județ.</p>
                                 <div id="judete-container" class="space-y-3 mb-2"></div>
                                 <button type="button" id="add-judet-btn" class="btn-add">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg> Adaugă alt județ
@@ -654,7 +670,6 @@
                             <!-- Culturi arabile – repeatable -->
                             <div class="mb-6">
                                 <label class="lbl">Structura culturilor arabile</label>
-                                <p class="field-note mb-3">Introduceți cultura și suprafața cultivată. Folosiți butonul „+" pentru a adăuga mai multe culturi.</p>
                                 <div id="culturi-container" class="space-y-2 mb-1">
                                     <div class="rep-row cultura-row">
                                         <div class="flex-1">
@@ -680,19 +695,23 @@
                             <label class="lbl mb-3 block">Pajiști permanente</label>
                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                                 <div>
-                                    <label for="f-pajisti" class="text-xs font-semibold text-slate-600 mb-1.5 block">Total pajiști (ha)</label>
-                                    <input type="number" id="f-pajisti" name="pajisti_totale" class="inp" placeholder="0.00" min="0" step="0.01">
-                                </div>
-                                <div>
-                                    <label for="f-pasuni" class="text-xs font-semibold text-slate-600 mb-1.5 block">Din care Pășuni (ha)</label>
+                                    <label for="f-pasuni" class="text-xs font-semibold text-slate-600 mb-1.5 block">Pășuni (ha)</label>
                                     <input type="number" id="f-pasuni" name="pasuni" class="inp" placeholder="0.00" min="0" step="0.01">
                                 </div>
                                 <div>
-                                    <label for="f-fanete" class="text-xs font-semibold text-slate-600 mb-1.5 block">Din care Fânețe (ha)</label>
+                                    <label for="f-fanete" class="text-xs font-semibold text-slate-600 mb-1.5 block">Fânețe (ha)</label>
                                     <input type="number" id="f-fanete" name="fanete" class="inp" placeholder="0.00" min="0" step="0.01">
                                 </div>
+                                <div>
+                                    <label for="f-pajisti" class="text-xs font-semibold text-slate-600 mb-1.5 block">
+                                        Total pajiști (ha)
+                                    </label>
+                                    <input type="number" id="f-pajisti" name="pajisti_totale" class="inp" placeholder="—" min="0" step="0.01"
+                                           readonly tabindex="-1"
+                                           style="background:rgba(241,245,249,0.7);color:#475569;cursor:default;">
+                                </div>
                             </div>
-                            <p class="field-note mt-1.5">Completați 0 în câmpurile care nu se aplică.</p>
+                            <p class="field-note mt-1.5">Introduceți Pășuni și Fânețe - totalul se calculează automat.</p>
                         </div><!-- /sector vegetal -->
 
                         <!-- ─── 4B.2 Sector Zootehnic (hidden) ─── -->
@@ -702,7 +721,7 @@
                                 <h3 class="text-base font-bold text-tech-green serif">Sector Zootehnic (Animale)</h3>
                             </div>
 
-                            <p class="text-xs text-slate-500 mb-4">Introduceți fiecare grupă de animale separat. <strong class="text-accent-green">Rasa</strong> este critică pentru calculul Sprijinului Cuplat Zootehnic (SCZ).</p>
+                            <p class="text-xs text-slate-500 mb-4">Introduceți fiecare grupă de animale separat.</p>
 
                             <div id="animale-container" class="space-y-3 mb-2">
                                 <div class="group-card animal-group">
@@ -712,14 +731,11 @@
                                             <input type="text" name="animal_specie[]" class="inp" placeholder="Ex: Bovine, Ovine…" list="dl-specii-animale" aria-label="Specia animalelor">
                                         </div>
                                         <div>
-                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">
-                                                Rasă
-                                                <span class="imp"><svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>critic SCZ</span>
-                                            </label>
+                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">Rasă <span class="text-red-500">*</span></label>
                                             <input type="text" name="animal_rasa[]" class="inp" placeholder="Ex: Simmental, Merinos…" aria-label="Rasa">
                                         </div>
                                         <div>
-                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">Categorie</label>
+                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">Categorie <span class="text-red-500">*</span></label>
                                             <input type="text" name="animal_categorie[]" class="inp" placeholder="Ex: Vaci lapte, Juninci…" list="dl-categorii-animale" aria-label="Categoria">
                                         </div>
                                         <div>
@@ -750,7 +766,7 @@
                                 <h3 class="text-base font-bold text-tech-green serif">Sector Pomicol (Livezi)</h3>
                             </div>
 
-                            <p class="text-xs text-slate-500 mb-4">Introduceți fiecare specie pomicolă separat. <strong class="text-accent-green">Vârsta plantației</strong> este determinantă pentru eligibilitatea la subvenții și sprijin cuplat pomicol.</p>
+                            <p class="text-xs text-slate-500 mb-4">Introduceți fiecare specie pomicolă separat</p>
 
                             <div id="specii-pom-container" class="space-y-3 mb-2">
                                 <div class="group-card specie-pom-group">
@@ -764,14 +780,10 @@
                                             <input type="number" name="pom_ha[]" class="inp" placeholder="Ex: 2.50" min="0.01" step="0.01" aria-label="Suprafața în ha">
                                         </div>
                                         <div>
-                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">
-                                                Anul înființării
-                                                <span class="imp"><svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>eligibilitate</span>
-                                            </label>
+                                            <label class="text-xs font-semibold text-slate-600 mb-1.5 block">Anul înființării <span class="text-red-500">*</span></label>
                                             <input type="number" name="pom_an[]" class="inp" placeholder="Ex: 2015" min="1950" max="2026" aria-label="Anul înființării plantației">
                                         </div>
                                     </div>
-                                    <p class="text-xs text-slate-400 mt-2.5 leading-relaxed">Subvențiile APIA pe pomicol depind de vârsta plantației, densitate și dacă este pe rod sau în declin.</p>
                                     <div class="flex justify-end mt-2">
                                         <button type="button" class="remove-specie-pom btn-del-group hidden" aria-label="Elimină această specie">
                                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
@@ -791,50 +803,72 @@
                     </div><!-- /bloc-4b -->
 
 
-                    <!-- ══════ PASUL 5 · ACORD + SUBMIT (hidden) ══════ -->
-                    <div id="bloc-5" class="form-card hidden">
-                        <div class="form-card-header">
-                            <span class="step-badge step-badge-check" aria-hidden="true">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
-                            </span>
-                            <div>
-                                <h2 class="text-lg font-bold text-tech-green serif leading-tight">Acord legal și trimitere</h2>
-                                <p class="text-xs text-slate-500 mt-0.5">Ultimul pas</p>
+                    <!-- ══════ PASUL 5 · OBSERVAȚII + ACORD + SUBMIT (hidden) ══════ -->
+                    <div id="bloc-5" class="hidden">
+
+                        <!-- Card 1: Observații -->
+                        <div class="form-card">
+                            <div class="form-card-header">
+                                <div class="flex items-center justify-center shrink-0 rounded-full bg-emerald-100" style="width:2.125rem;height:2.125rem;">
+                                    <svg style="width:1.125rem;height:1.125rem;" fill="currentColor" class="text-accent-green" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h2 class="text-lg font-bold text-tech-green serif leading-tight">Observații / Informații suplimentare</h2>
+                                </div>
                             </div>
+                            <textarea id="f-observatii" name="observatii" class="inp" rows="3"
+                                      placeholder="Adăugați orice informații relevante: context specific al exploatației, întrebări pentru specialist, acorduri de arendă, parcele izolate, investiții planificate..."
+                                      style="resize:vertical; min-height:4.5rem;"></textarea>
+                            <p class="field-note mt-1.5">Orice detaliu suplimentar ne ajută să identificăm scheme de sprijin pe care analiza standard nu le-ar evidenția.</p>
                         </div>
 
-                        <!-- GDPR -->
-                        <div class="mb-6">
-                            <label class="gdpr-wrap" for="f-gdpr">
-                                <input type="checkbox" id="f-gdpr" name="gdpr">
-                                <p class="text-sm text-slate-700 leading-relaxed">
-                                    Sunt de acord cu <strong>prelucrarea datelor cu caracter personal</strong> în scopul realizării și transmiterii evaluării APIA gratuite de către Dr. Ing. Tiberiu Drăghici. Datele nu vor fi utilizate în alte scopuri și nu vor fi transmise terților. <span class="text-red-500">*</span>
+                        <!-- Card 2: Acord legal + Submit -->
+                        <div class="form-card">
+                            <div class="form-card-header">
+                                <span class="step-badge step-badge-check" aria-hidden="true">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                </span>
+                                <div>
+                                    <h2 class="text-lg font-bold text-tech-green serif leading-tight">Acord legal și trimitere</h2>
+                                </div>
+                            </div>
+
+                            <!-- GDPR -->
+                            <div class="mb-6">
+                                <label class="gdpr-wrap" for="f-gdpr">
+                                    <input type="checkbox" id="f-gdpr" name="gdpr">
+                                    <p class="text-sm text-slate-700 leading-relaxed">
+                                        Sunt de acord cu <strong>prelucrarea datelor cu caracter personal</strong> în scopul realizării și transmiterii evaluării APIA gratuite de către Dr. Ing. Tiberiu Drăghici. Datele nu vor fi utilizate în alte scopuri și nu vor fi transmise terților. <span class="text-red-500">*</span>
+                                    </p>
+                                </label>
+                                <p id="err-gdpr" class="ferr mt-2" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span>Acordul dvs. este obligatoriu pentru procesarea cererii.</span></p>
+                            </div>
+
+                            <!-- Submit area -->
+                            <div id="submit-area">
+                                <button type="submit" class="submit-btn">
+                                    <svg class="w-5 h-5 inline-block mr-2 -mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                                    Generează estimarea gratuită
+                                </button>
+                                <p class="text-xs text-center text-slate-400 mt-3 flex items-center justify-center gap-1.5">
+                                    <svg class="w-3.5 h-3.5 shrink-0 text-slate-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+                                    Integrarea cu sistemul de analiză este în curs de implementare. Analiza va fi transmisă pe emailul furnizat.
                                 </p>
-                            </label>
-                            <p id="err-gdpr" class="ferr mt-2" role="alert"><svg class="w-3 h-3 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg><span>Acordul dvs. este obligatoriu pentru procesarea cererii.</span></p>
-                        </div>
-
-                        <!-- Submit area -->
-                        <div id="submit-area">
-                            <button type="submit" class="submit-btn">
-                                <svg class="w-5 h-5 inline-block mr-2 -mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                                Generează estimarea gratuită
-                            </button>
-                            <p class="text-xs text-center text-slate-400 mt-3 flex items-center justify-center gap-1.5">
-                                <svg class="w-3.5 h-3.5 shrink-0 text-slate-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
-                                Integrarea cu sistemul de analiză este în curs de implementare. Analiza va fi transmisă pe emailul furnizat.
-                            </p>
-                        </div>
-
-                        <!-- Success placeholder -->
-                        <div id="success-placeholder" class="hidden text-center py-6">
-                            <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                                <svg class="w-8 h-8 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                             </div>
-                            <h3 class="text-xl font-bold text-tech-green serif mb-2">Formular completat cu succes!</h3>
-                            <p class="text-sm text-slate-600 max-w-md mx-auto mb-5">Integrarea cu sistemul de analiză este în curs de implementare. Între timp, vă rugăm să contactați direct <a href="mailto:drgtiberiu@gmail.com" class="text-accent-green font-semibold hover:underline">drgtiberiu@gmail.com</a>.</p>
-                            <a href="index.html" class="inline-block px-6 py-3 bg-accent-green text-white font-bold rounded-xl text-sm hover:bg-tech-green transition-all">Înapoi la pagina principală</a>
+
+                            <!-- Success placeholder -->
+                            <div id="success-placeholder" class="hidden text-center py-6">
+                                <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <svg class="w-8 h-8 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-tech-green serif mb-2">Formular completat cu succes!</h3>
+                                <p class="text-sm text-slate-600 max-w-md mx-auto mb-5">Integrarea cu sistemul de analiză este în curs de implementare. Între timp, vă rugăm să contactați direct <a href="mailto:drgtiberiu@gmail.com" class="text-accent-green font-semibold hover:underline">drgtiberiu@gmail.com</a>.</p>
+                                <a href="index.html" class="inline-block px-6 py-3 bg-accent-green text-white font-bold rounded-xl text-sm hover:bg-tech-green transition-all">Înapoi la pagina principală</a>
+                            </div>
                         </div>
+
                     </div><!-- /bloc 5 -->
 
                 </form>
@@ -997,6 +1031,12 @@
 
     btnDA.addEventListener('click', () => selectPath('DA'));
     btnNU.addEventListener('click', () => selectPath('NU'));
+
+    // "Nu am PDF" → trece la completare manuală (identic cu NU)
+    document.getElementById('btn-no-pdf').addEventListener('click', () => {
+        selectPath('NU');
+        setTimeout(() => bloc4B.scrollIntoView({ behavior: 'smooth', block: 'start' }), 250);
+    });
 
     // ═══════════════════════════════════════════════════════
     //  SECTOR CHECKBOXES
@@ -1238,6 +1278,7 @@
 
     // ── Culturi arabile ──
     const culturiContainer = document.getElementById('culturi-container');
+    const speciiPomContainer = document.getElementById('specii-pom-container'); // declarat devreme — folosit în calcSumaCulturi()
     document.getElementById('add-cultura-btn').addEventListener('click', () => {
         const div = document.createElement('div');
         div.className = 'rep-row cultura-row';
@@ -1255,6 +1296,69 @@
         refreshDelBtns(culturiContainer, '.cultura-row', '.remove-cultura');
     });
 
+    // ── Validare sumă culturi vs suprafață totală ──────────────────────────
+    function calcSumaCulturi() {
+        let sum = 0;
+        culturiContainer.querySelectorAll('input[name="cultura_ha[]"]').forEach(inp => {
+            const v = parseFloat(inp.value);
+            if (!isNaN(v) && v > 0) sum += v;
+        });
+        // Include și pajiștile permanente (fac parte din suprafața sectorului vegetal)
+        const pajisti = parseFloat(document.getElementById('f-pajisti').value);
+        if (!isNaN(pajisti) && pajisti > 0) sum += pajisti;
+        // Include și suprafețele pomicole
+        speciiPomContainer.querySelectorAll('input[name="pom_ha[]"]').forEach(inp => {
+            const v = parseFloat(inp.value);
+            if (!isNaN(v) && v > 0) sum += v;
+        });
+        return Math.round(sum * 100) / 100;
+    }
+
+    function validateSumaCulturi() {
+        const suma   = calcSumaCulturi();
+        const supTot = parseFloat(document.getElementById('f-sup-tot').value);
+        // Nu validăm dacă nu există date suficiente
+        if (isNaN(supTot) || supTot <= 0 || suma === 0) { hideErr('err-suma-culturi'); return true; }
+        const ok = suma <= supTot + 0.005; // toleranță minimă pentru erori floating-point
+        if (!ok) {
+            showErr('err-suma-culturi',
+                `Suma suprafețelor din sectoarele declarate — culturi arabile, pajiști și pomicol (${suma.toFixed(2)} ha) — depășește suprafața totală declarată a exploatației (${supTot.toFixed(2)} ha). Verificați datele introduse.`);
+        } else {
+            hideErr('err-suma-culturi');
+        }
+        return ok;
+    }
+
+    // Live: la modificarea oricărui câmp ha cultură
+    culturiContainer.addEventListener('input', e => {
+        if (e.target.name === 'cultura_ha[]') validateSumaCulturi();
+    });
+
+    // Live: la modificarea pajiștilor permanente
+    // Suma Pășuni + Fânețe → Total pajiști (calculat automat, câmp readonly)
+    function updateTotalPajisti() {
+        const p = parseFloat(document.getElementById('f-pasuni').value) || 0;
+        const f = parseFloat(document.getElementById('f-fanete').value) || 0;
+        const total = Math.round((p + f) * 100) / 100;
+        document.getElementById('f-pajisti').value = total > 0 ? total : '';
+        // Re-validează suma față de suprafața totală
+        if (document.getElementById('check-vegetal').checked) validateSumaCulturi();
+    }
+    document.getElementById('f-pasuni').addEventListener('input', updateTotalPajisti);
+    document.getElementById('f-fanete').addEventListener('input', updateTotalPajisti);
+
+    // Live: la modificarea suprafețelor pomicole
+    speciiPomContainer.addEventListener('input', e => {
+        if (e.target.name === 'pom_ha[]') validateSumaCulturi();
+    });
+
+    // Live: la modificarea suprafeței totale (re-verifică dacă vreun sector e activ)
+    document.getElementById('f-sup-tot').addEventListener('input', () => {
+        if ((document.getElementById('check-vegetal').checked || document.getElementById('check-pomicol').checked) && calcSumaCulturi() > 0) {
+            validateSumaCulturi();
+        }
+    });
+
     // ── Animale ──
     const animaleContainer = document.getElementById('animale-container');
     function animalGroupHTML() {
@@ -1262,9 +1366,9 @@
             <div class="grid sm:grid-cols-2 gap-3">
                 <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Specie <span class="text-red-500">*</span></label>
                     <input type="text" name="animal_specie[]" class="inp" placeholder="Ex: Bovine, Ovine…" list="dl-specii-animale" aria-label="Specia"></div>
-                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Rasă <span class="imp" style="display:inline-flex"><svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>critic SCZ</span></label>
+                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Rasă <span class="text-red-500">*</span></label>
                     <input type="text" name="animal_rasa[]" class="inp" placeholder="Ex: Simmental, Merinos…" aria-label="Rasa"></div>
-                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Categorie</label>
+                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Categorie <span class="text-red-500">*</span></label>
                     <input type="text" name="animal_categorie[]" class="inp" placeholder="Ex: Vaci lapte, Juninci…" list="dl-categorii-animale" aria-label="Categorie"></div>
                 <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Număr capete <span class="text-red-500">*</span></label>
                     <input type="number" name="animal_capete[]" class="inp" placeholder="Ex: 25" min="1" step="1" aria-label="Nr capete"></div>
@@ -1290,7 +1394,6 @@
     });
 
     // ── Specii pomicole ──
-    const speciiPomContainer = document.getElementById('specii-pom-container');
     function speciePomHTML() {
         return `<div class="group-card specie-pom-group">
             <div class="grid sm:grid-cols-3 gap-3">
@@ -1298,10 +1401,9 @@
                     <input type="text" name="pom_specie[]" class="inp" placeholder="Ex: Cireș, Piersic…" list="dl-specii-pom" aria-label="Specia pomicolă"></div>
                 <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Suprafață (ha) <span class="text-red-500">*</span></label>
                     <input type="number" name="pom_ha[]" class="inp" placeholder="Ex: 1.20" min="0.01" step="0.01" aria-label="ha"></div>
-                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Anul înființării <span class="imp" style="display:inline-flex"><svg class="w-2.5 h-2.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>eligibilitate</span></label>
+                <div><label class="text-xs font-semibold text-slate-600 mb-1.5 block">Anul înființării <span class="text-red-500">*</span></label>
                     <input type="number" name="pom_an[]" class="inp" placeholder="Ex: 2010" min="1950" max="2026" aria-label="Anul înființării"></div>
             </div>
-            <p class="text-xs text-slate-400 mt-2.5 leading-relaxed">Subvențiile pe pomicol depind de vârsta plantației, densitate și dacă este pe rod sau în declin.</p>
             <div class="flex justify-end mt-2">
                 <button type="button" class="remove-specie-pom btn-del-group" aria-label="Elimină specia">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
@@ -1437,37 +1539,67 @@
             const cbV = g('check-vegetal'), cbZ = g('check-zootehnic'), cbP = g('check-pomicol');
             if (!cbV.checked && !cbZ.checked && !cbP.checked) { showErr('err-sectoare'); ok = false; } else hideErr('err-sectoare');
 
-            // Sector vegetal
+            // Sector vegetal — fiecare rând: cultură + ha obligatorii
             if (cbV.checked) {
-                let anyV = false;
+                let secOk = true;
                 culturiContainer.querySelectorAll('.cultura-row').forEach(r => {
                     const n = r.querySelector('input[name="cultura_nume[]"]');
                     const h = r.querySelector('input[name="cultura_ha[]"]');
-                    if (n && n.value.trim() && h && parseFloat(h.value) > 0) anyV = true;
+                    const nOk = n && n.value.trim().length > 0;
+                    const hOk = h && parseFloat(h.value) > 0;
+                    if (n) setInpErr(n, !nOk);
+                    if (h) setInpErr(h, !hOk);
+                    if (!nOk || !hOk) secOk = false;
                 });
-                if (!anyV) { showErr('err-culturi'); ok = false; } else hideErr('err-culturi');
+                if (!secOk) { showErr('err-culturi', 'Completați cultura și suprafața (ha) pentru fiecare rând declarat.'); ok = false; }
+                else hideErr('err-culturi');
             }
 
-            // Sector zootehnic
+            // Sector zootehnic — fiecare grupă: specie, rasă, categorie, capete obligatorii
             if (cbZ.checked) {
-                let anyZ = false;
+                let secOk = true;
                 animaleContainer.querySelectorAll('.animal-group').forEach(grp => {
                     const sp  = grp.querySelector('input[name="animal_specie[]"]');
+                    const ra  = grp.querySelector('input[name="animal_rasa[]"]');
+                    const cat = grp.querySelector('input[name="animal_categorie[]"]');
                     const cap = grp.querySelector('input[name="animal_capete[]"]');
-                    if (sp && sp.value.trim() && cap && parseInt(cap.value) >= 1) anyZ = true;
+                    const spOk  = sp  && sp.value.trim().length > 0;
+                    const raOk  = ra  && ra.value.trim().length > 0;
+                    const catOk = cat && cat.value.trim().length > 0;
+                    const capOk = cap && parseInt(cap.value) >= 1;
+                    if (sp)  setInpErr(sp,  !spOk);
+                    if (ra)  setInpErr(ra,  !raOk);
+                    if (cat) setInpErr(cat, !catOk);
+                    if (cap) setInpErr(cap, !capOk);
+                    if (!spOk || !raOk || !catOk || !capOk) secOk = false;
                 });
-                if (!anyZ) { showErr('err-animale'); ok = false; } else hideErr('err-animale');
+                if (!secOk) { showErr('err-animale', 'Completați toate câmpurile (specie, rasă, categorie, capete) pentru fiecare grupă de animale.'); ok = false; }
+                else hideErr('err-animale');
             }
 
-            // Sector pomicol
+            // Sector pomicol — fiecare grupă: specie, ha, an înființare obligatorii
             if (cbP.checked) {
-                let anyP = false;
+                let secOk = true;
                 speciiPomContainer.querySelectorAll('.specie-pom-group').forEach(grp => {
                     const sp = grp.querySelector('input[name="pom_specie[]"]');
                     const ha = grp.querySelector('input[name="pom_ha[]"]');
-                    if (sp && sp.value.trim() && ha && parseFloat(ha.value) > 0) anyP = true;
+                    const an = grp.querySelector('input[name="pom_an[]"]');
+                    const spOk = sp && sp.value.trim().length > 0;
+                    const haOk = ha && parseFloat(ha.value) > 0;
+                    const anVal = an ? parseInt(an.value) : 0;
+                    const anOk = an && an.value.trim() !== '' && anVal >= 1950 && anVal <= 2026;
+                    if (sp) setInpErr(sp, !spOk);
+                    if (ha) setInpErr(ha, !haOk);
+                    if (an) setInpErr(an, !anOk);
+                    if (!spOk || !haOk || !anOk) secOk = false;
                 });
-                if (!anyP) { showErr('err-specii-pom'); ok = false; } else hideErr('err-specii-pom');
+                if (!secOk) { showErr('err-specii-pom', 'Completați toate câmpurile (specie, suprafață, anul înființării) pentru fiecare plantație pomicolă.'); ok = false; }
+                else hideErr('err-specii-pom');
+            }
+
+            // Validare suprafață totală: culturi + pajiști + pomicol ≤ suprafața totală exploatație
+            if (cbV.checked || cbP.checked) {
+                if (!validateSumaCulturi()) ok = false;
             }
         }
 

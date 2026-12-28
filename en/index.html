@@ -11,8 +11,7 @@
     <link rel="alternate" hreflang="ro" href="https://tiberiudraghici.github.io/">
     <link rel="alternate" hreflang="en" href="https://tiberiudraghici.github.io/en/">
     <link rel="alternate" hreflang="x-default" href="https://tiberiudraghici.github.io/">
-    <meta name="theme-color" content="#0F172A">
-    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0F2622">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -31,7 +30,7 @@
     <meta name="twitter:image:alt" content="Dr. Eng. Tiberiu Drăghici, Judicial Technical Expert in Agriculture">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
     <script type="application/ld+json">
 {
@@ -220,6 +219,8 @@
   ]
 }
     </script>
+    <script>document.documentElement.classList.add('js')</script>
+    <script defer src="../consent.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -229,9 +230,10 @@
         <div class="right">
             <nav class="nav"><a href="#servicii">Services</a><a href="#etape">Process</a><a href="#experienta">Experience</a><a href="#intrebari">Questions</a><a class="btn btn-small" href="#contact">Request an assessment</a></nav>
             <div class="lang"><a href="../index.html" hreflang="ro">RO</a><a href="index.html" hreflang="en" aria-current="true">EN</a></div>
-            <details class="menu"><summary>Menu</summary><div><a href="#servicii">Services</a><a href="#etape">Process</a><a href="#experienta">Experience</a><a href="#intrebari">Questions</a><a class="btn btn-small" href="#contact">Request an assessment</a></div></details>
+            <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
         </div>
     </div>
+    <nav class="panel" id="panel" aria-label="Menu"><a href="#servicii">Services</a><a href="#etape">Process</a><a href="#experienta">Experience</a><a href="#intrebari">Questions</a><a class="btn btn-small" href="#contact">Request an assessment</a></nav>
 </header>
 <main id="main">
     <section class="hero">
@@ -240,24 +242,36 @@
                 <p class="role">Judicial Technical Expert in Agriculture</p>
                 <h1>Agricultural technical expertise and field assessments</h1>
                 <p class="lead">Drought, heat, hail and frost damage is inspected in the field and documented in technical reports. Court and out-of-court assessments in Romania's Central Region.</p>
-                <div class="actions"><a class="btn" href="#contact">Request an assessment</a><a href="#servicii">See services</a></div>
+                <div class="actions"><a class="btn" href="#contact">Request an assessment</a><a class="btn btn-outline" href="#servicii">See services</a></div>
                 <p class="muted">Authorized by the Romanian Ministry of Justice, specialization Agriculture. PhD in agronomy.</p>
             </div>
             <img src="../Prezentare.jpg" alt="Dr. Eng. Tiberiu Drăghici, Judicial Technical Expert in Agriculture" width="1536" height="1546" fetchpriority="high">
         </div>
     </section>
 
-    <section class="section alt">
+    <section class="trust" aria-label="Professional credentials">
+        <div class="wrap">
+            <ul>
+                <li><strong>Ministry of Justice</strong><span>Authorized, specialization Agriculture</span></li>
+                <li><strong>Dr. Eng.</strong><span>PhD in agronomy</span></li>
+                <li><strong>UAV pilot</strong><span>AACR certified, categories A1/A3 and A2</span></li>
+                <li><strong>Central Region</strong><span>Service area, Romania</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section">
         <div class="wrap">
             <h2>When an expert assessment helps</h2>
             <div class="grid two"><div class="card"><h3>Your crop has been damaged</h3><p class="muted">Drought, heat, hail or frost. Request the assessment before harvest or tillage, while the evidence can still be inspected.</p></div><div class="card"><h3>You disagree with an assessment</h3><p class="muted">You need a technical opinion independent of the insurer or the other party.</p></div><div class="card"><h3>You are in a dispute</h3><p class="muted">The case needs technical clarification about the crop, the land or the farming practice.</p></div><div class="card"><h3>The area is hard to verify</h3><p class="muted">Large or hard-to-reach parcels that can be mapped with a drone and GIS.</p></div></div>
         </div>
     </section>
 
-    <section class="section" id="servicii">
+    <section class="section alt" id="servicii">
         <div class="wrap">
             <h2>Services</h2>
-            <article id="s1" class="card card-main">
+            <article id="s1" class="card service card-main">
+                <div class="card-head"><span class="card-num" aria-hidden="true">01</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4H6a1 1 0 0 0-1 1v15a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-3"/><path d="M9 3h6v3H9z"/><path d="m9 14 2 2 4-4"/></svg></div>
                 <h3>Agricultural technical expertise</h3>
                 <p class="muted">Court and out-of-court, including crop damage assessment. For farmers, insurers, institutions and lawyers.</p>
                 <p>The crop is inspected, the probable cause of damage is determined and the yield loss is estimated. The plants' capacity to recover is also assessed.</p>
@@ -266,7 +280,8 @@
                 <p><a class="btn" href="#contact">Request an assessment</a></p>
             </article>
             <div class="grid two">
-            <article id="s2" class="card ">
+            <article id="s2" class="card service">
+                <div class="card-head"><span class="card-num" aria-hidden="true">02</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/><path d="M9 17v-3M12 17v-6M15 17v-4"/></svg></div>
                 <h3>Technical chapters for feasibility studies</h3>
                 <p class="muted">AFIR, PNRR and private funding. For farmers, consulting firms and project designers.</p>
                 
@@ -274,7 +289,8 @@
                 <ul><li>soil and climate characterization, with drought, frost and hail risk assessment;</li><li>evaluation of the proposed production technology;</li><li>production models and climate scenarios.</li></ul>
                 <p><a href="#contact">Request a technical chapter</a></p>
             </article>
-            <article id="s3" class="card ">
+            <article id="s3" class="card service">
+                <div class="card-head"><span class="card-num" aria-hidden="true">03</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5.5" cy="5.5" r="2.5"/><circle cx="18.5" cy="5.5" r="2.5"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/><path d="M9 9h6v6H9z"/><path d="m7.3 7.3 1.7 1.7M16.7 7.3 15 9M7.3 16.7 9 15M16.7 16.7 15 15"/></svg></div>
                 <h3>UAV remote sensing, GIS and precision agriculture</h3>
                 <p class="muted">For farms, researchers and organizations.</p>
                 
@@ -286,7 +302,7 @@
         </div>
     </section>
 
-    <section class="section alt" id="etape">
+    <section class="section" id="etape">
         <div class="wrap">
             <h2>How the work proceeds</h2>
             <ol class="steps grid three"><li><h3>Send your request</h3><p>State the exact location of the parcel or parcels, the crop, the area and what happened. The documents needed and the terms of the work are then agreed.</p></li><li><h3>Field inspection</h3><p>The parcel is checked and measured, with a drone survey when it helps. The data is analyzed together with your documents.</p></li><li><h3>You receive the report</h3><p>The report sets out the findings and conclusions. In court cases it includes the method used, maps and photographs.</p></li></ol>
@@ -294,7 +310,7 @@
         </div>
     </section>
 
-    <section class="section" id="experienta">
+    <section class="section alt" id="experienta">
         <div class="wrap split">
             <div>
                 <h2>Qualifications and experience</h2>
@@ -306,14 +322,14 @@
         </div>
     </section>
 
-    <section class="section alt" id="intrebari">
+    <section class="section" id="intrebari">
         <div class="wrap narrow">
             <h2>Frequently asked questions</h2>
             <details class="faq"><summary>How soon after damage should I contact you?</summary><p>As soon as possible. Evidence can change quickly. After harvest or tillage, part of it can no longer be inspected.</p></details><details class="faq"><summary>What is the difference between a court and an out-of-court assessment?</summary><p>A court assessment is ordered within legal proceedings. You request an out-of-court assessment directly, outside any proceedings.</p></details><details class="faq"><summary>I am already in court. Can I still work with you?</summary><p>Yes. Participation as a party-appointed expert can be requested, subject to the court's approval.</p></details><details class="faq"><summary>What information should I prepare?</summary><p>The exact location of the parcel or parcels, crop, area, date of the event, photographs and any documents from the insurer or institution.</p></details><details class="faq"><summary>Where do you travel?</summary><p>Brașov, Sibiu, Alba, Mureș, Harghita and Covasna counties. Technical studies can be prepared for the whole country.</p></details><details class="faq"><summary>What does it cost?</summary><p>It depends on the crop, area, location and type of problem. The cost is agreed after your request is received.</p></details>
         </div>
     </section>
 
-    <section class="section" id="contact">
+    <section class="section alt" id="contact">
         <div class="wrap narrow">
             <h2>Request an assessment</h2>
             <p class="muted">State the parcel location, the crop and what happened. The documents needed and the terms of the work are agreed after your request is received.</p>
@@ -336,11 +352,22 @@
     <div class="wrap">
         <p>© 2026 Dr. Eng. Tiberiu Drăghici. Judicial Technical Expert in Agriculture. All rights reserved.</p>
         <p><a href="mailto:drgtiberiu@gmail.com">drgtiberiu@gmail.com</a></p>
+        <p class="legal"><a href="cookies.html">Cookie Policy</a><a href="privacy.html">Privacy Policy</a><button type="button" class="link-btn" data-cookie-settings>Cookie Settings</button></p>
     </div>
 </footer>
 <script data-goatcounter="https://sitepersonal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
-document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
+(()=>{
+    const burger=document.querySelector('.burger');
+    const panel=document.getElementById('panel');
+    const set=open=>{burger.setAttribute('aria-expanded',open);panel.classList.toggle('open',open);};
+    const isOpen=()=>panel.classList.contains('open');
+    burger.addEventListener('click',()=>set(!isOpen()));
+    panel.addEventListener('click',e=>{if(e.target.closest('a'))set(false);});
+    document.addEventListener('click',e=>{if(isOpen()&&!panel.contains(e.target)&&!burger.contains(e.target))set(false);});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&isOpen()){set(false);burger.focus();}});
+    matchMedia('(min-width: 1041px)').addEventListener('change',e=>{if(e.matches)set(false);});
+})();
 const form=document.getElementById('form');
 const status=document.getElementById('status');
 form.addEventListener('submit',async e=>{

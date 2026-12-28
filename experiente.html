@@ -11,8 +11,7 @@
     <link rel="alternate" hreflang="ro" href="https://tiberiudraghici.github.io/experiente.html">
     <link rel="alternate" hreflang="en" href="https://tiberiudraghici.github.io/en/experiences.html">
     <link rel="alternate" hreflang="x-default" href="https://tiberiudraghici.github.io/experiente.html">
-    <meta name="theme-color" content="#0F172A">
-    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0F2622">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -31,7 +30,7 @@
     <meta name="twitter:image:alt" content="Dr. Ing. Tiberiu Drăghici, expert tehnic judiciar în agricultură">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script type="application/ld+json">
 {
@@ -90,6 +89,8 @@
   ]
 }
     </script>
+    <script>document.documentElement.classList.add('js')</script>
+    <script defer src="consent.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Sari la conținut</a>
@@ -99,12 +100,13 @@
         <div class="right">
             <nav class="nav"><a href="index.html#servicii">Servicii</a><a href="index.html#etape">Etape</a><a href="index.html#experienta">Experiență</a><a href="index.html#intrebari">Întrebări</a><a class="btn btn-small" href="index.html#contact">Solicitați o evaluare</a></nav>
             <div class="lang"><a href="experiente.html" hreflang="ro" aria-current="true">RO</a><a href="en/experiences.html" hreflang="en">EN</a></div>
-            <details class="menu"><summary>Meniu</summary><div><a href="index.html#servicii">Servicii</a><a href="index.html#etape">Etape</a><a href="index.html#experienta">Experiență</a><a href="index.html#intrebari">Întrebări</a><a class="btn btn-small" href="index.html#contact">Solicitați o evaluare</a></div></details>
+            <button type="button" class="burger" aria-label="Meniu" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
         </div>
     </div>
+    <nav class="panel" id="panel" aria-label="Meniu"><a href="index.html#servicii">Servicii</a><a href="index.html#etape">Etape</a><a href="index.html#experienta">Experiență</a><a href="index.html#intrebari">Întrebări</a><a class="btn btn-small" href="index.html#contact">Solicitați o evaluare</a></nav>
 </header>
 <main id="main">
-    <section class="hero">
+    <section class="hero page-head">
         <div class="wrap" style="display:block">
             <h1>Experiență și proiecte</h1>
             <p class="lead">Proiecte de teren, cercetare aplicată și sisteme de monitorizare, 2019-2026.</p>
@@ -231,10 +233,22 @@
     <div class="wrap">
         <p>© 2026 Dr. Ing. Tiberiu Drăghici. Expert tehnic judiciar în agricultură. Toate drepturile rezervate.</p>
         <p><a href="mailto:drgtiberiu@gmail.com">drgtiberiu@gmail.com</a></p>
+        <p class="legal"><a href="cookie.html">Politica de cookie-uri</a><a href="confidentialitate.html">Politica de confidențialitate</a><button type="button" class="link-btn" data-cookie-settings>Setări cookie-uri</button></p>
     </div>
 </footer>
+<script data-goatcounter="https://sitepersonal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
-document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
+(()=>{
+    const burger=document.querySelector('.burger');
+    const panel=document.getElementById('panel');
+    const set=open=>{burger.setAttribute('aria-expanded',open);panel.classList.toggle('open',open);};
+    const isOpen=()=>panel.classList.contains('open');
+    burger.addEventListener('click',()=>set(!isOpen()));
+    panel.addEventListener('click',e=>{if(e.target.closest('a'))set(false);});
+    document.addEventListener('click',e=>{if(isOpen()&&!panel.contains(e.target)&&!burger.contains(e.target))set(false);});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&isOpen()){set(false);burger.focus();}});
+    matchMedia('(min-width: 1041px)').addEventListener('change',e=>{if(e.matches)set(false);});
+})();
 const viewer=document.getElementById('viewer');
 const big=document.getElementById('viewer-img');
 let set=[],i=0;

@@ -11,8 +11,7 @@
     <link rel="alternate" hreflang="ro" href="https://tiberiudraghici.github.io/">
     <link rel="alternate" hreflang="en" href="https://tiberiudraghici.github.io/en/">
     <link rel="alternate" hreflang="x-default" href="https://tiberiudraghici.github.io/">
-    <meta name="theme-color" content="#0F172A">
-    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0F2622">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -31,7 +30,7 @@
     <meta name="twitter:image:alt" content="Dr. Ing. Tiberiu Drăghici, expert tehnic judiciar în agricultură">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script type="application/ld+json">
 {
@@ -224,6 +223,8 @@
   ]
 }
     </script>
+    <script>document.documentElement.classList.add('js')</script>
+    <script defer src="consent.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Sari la conținut</a>
@@ -233,9 +234,10 @@
         <div class="right">
             <nav class="nav"><a href="#servicii">Servicii</a><a href="#etape">Etape</a><a href="#experienta">Experiență</a><a href="#intrebari">Întrebări</a><a class="btn btn-small" href="#contact">Solicitați o evaluare</a></nav>
             <div class="lang"><a href="index.html" hreflang="ro" aria-current="true">RO</a><a href="en/index.html" hreflang="en">EN</a></div>
-            <details class="menu"><summary>Meniu</summary><div><a href="#servicii">Servicii</a><a href="#etape">Etape</a><a href="#experienta">Experiență</a><a href="#intrebari">Întrebări</a><a class="btn btn-small" href="#contact">Solicitați o evaluare</a></div></details>
+            <button type="button" class="burger" aria-label="Meniu" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
         </div>
     </div>
+    <nav class="panel" id="panel" aria-label="Meniu"><a href="#servicii">Servicii</a><a href="#etape">Etape</a><a href="#experienta">Experiență</a><a href="#intrebari">Întrebări</a><a class="btn btn-small" href="#contact">Solicitați o evaluare</a></nav>
 </header>
 <main id="main">
     <section class="hero">
@@ -244,33 +246,46 @@
                 <p class="role">Expert tehnic judiciar în agricultură</p>
                 <h1>Expertiză tehnică agricolă și evaluări de teren</h1>
                 <p class="lead">Pagubele produse de secetă, arșiță, grindină, îngheț sau alte evenimente sunt constatate în teren și documentate în rapoarte tehnice. Expertize judiciare și extrajudiciare în Regiunea Centru.</p>
-                <div class="actions"><a class="btn" href="#contact">Solicitați o evaluare</a><a href="#servicii">Vedeți serviciile</a></div>
+                <div class="actions"><a class="btn" href="#contact">Solicitați o evaluare</a><a class="btn btn-outline" href="#servicii">Vedeți serviciile</a></div>
                 <p class="muted">Expert tehnic judiciar și extrajudiciar, autorizat de Ministerul Justiției, specializarea Agricultură.</p>
             </div>
             <img src="Prezentare.jpg" alt="Dr. Ing. Tiberiu Drăghici, expert tehnic judiciar în agricultură" width="1536" height="1546" fetchpriority="high">
         </div>
     </section>
 
-    <section class="section alt">
+    <section class="trust" aria-label="Repere profesionale">
+        <div class="wrap">
+            <ul>
+                <li><strong>Ministerul Justiției</strong><span>Autorizare în specializarea Agricultură</span></li>
+                <li><strong>Doctorat</strong><span>Cercetare aplicată în fiozologie vegetală - stres abiotic</span></li>
+                <li><strong>Pilot UAV</strong><span>Certificat AACR, categoriile A1/A3 și A2</span></li>
+                <li><strong>Regiunea Centru</strong><span>Zona de interes</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section">
         <div class="wrap">
             <h2>Când ajută o expertiză</h2>
             <div class="grid two"><div class="card"><h3>Cultura a fost afectată</h3><p class="muted">Secetă, arșiță, grindină, îngheț sau alte evenimente antropice. Solicitați evaluarea înainte de recoltare sau de lucrările de prelucrare a solului, cât timp urmele se pot constata.</p></div><div class="card"><h3>Nu sunteți de acord cu o evaluare</h3><p class="muted">Aveți nevoie de un punct de vedere tehnic independent față de cel al asigurătorului sau al altei părți.</p></div><div class="card"><h3>Aveți un litigiu</h3><p class="muted">Cazul cere lămuriri tehnice despre cultură, teren sau tehnologia aplicată.</p></div><div class="card"><h3>Suprafața este greu de verificat</h3><p class="muted">Parcele întinse sau greu accesibile, care se pot cartografia cu drona și tehnologie GIS.</p></div></div>
         </div>
     </section>
 
-    <section class="section" id="servicii">
+    <section class="section alt" id="servicii">
         <div class="wrap">
             <h2>Servicii</h2>
-            <article id="s1" class="card card-main">
+            <article id="s1" class="card service card-main">
+                <div class="card-head"><span class="card-num" aria-hidden="true">01</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4H6a1 1 0 0 0-1 1v15a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-3"/><path d="M9 3h6v3H9z"/><path d="m9 14 2 2 4-4"/></svg></div>
                 <h3>Expertiză tehnică agricolă</h3>
                 <p class="muted">Judiciară și extrajudiciară, inclusiv evaluarea daunelor. Pentru fermieri, asigurători, instituții și avocați.</p>
                 <p>Se constată starea culturii, se stabilește cauza pagubei, se estimează pierderea de producție și se analizează capacitatea plantelor de a se regenera.</p>
                 <p><strong>Livrabile:</strong></p>
-                <ul><li>raport de expertiză sau de constatare;</li><li>estimarea pierderilor de producție;</li><li>hărți ale suprafeței afectate, când cazul cere survol.</li></ul>
+                <ul><li>raport de expertiză sau de constatare;</li><li>estimarea pierderilor de producție;</li><li>hărți ale suprafeței afectate.</li></ul>
                 <p><a class="btn" href="#contact">Solicitați o evaluare</a></p>
             </article>
             <div class="grid two">
-            <article id="s2" class="card ">
+            <article id="s2" class="card service">
+                <div class="card-head"><span class="card-num" aria-hidden="true">02</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/><path d="M9 17v-3M12 17v-6M15 17v-4"/></svg></div>
                 <h3>Capitole tehnice în studii de fezabilitate</h3>
                 <p class="muted">AFIR, PNRR și fonduri private. Pentru fermieri, firme de consultanță și proiectanți.</p>
                 
@@ -278,7 +293,8 @@
                 <ul><li>caracterizare pedoclimatică și evaluarea riscului abiotic;</li><li>evaluarea tehnologiei de producție propuse;</li><li>modele de producție și scenarii climatice.</li></ul>
                 <p><a href="#contact">Solicitați un capitol tehnic</a></p>
             </article>
-            <article id="s3" class="card ">
+            <article id="s3" class="card service">
+                <div class="card-head"><span class="card-num" aria-hidden="true">03</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5.5" cy="5.5" r="2.5"/><circle cx="18.5" cy="5.5" r="2.5"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/><path d="M9 9h6v6H9z"/><path d="m7.3 7.3 1.7 1.7M16.7 7.3 15 9M7.3 16.7 9 15M16.7 16.7 15 15"/></svg></div>
                 <h3>Teledetecție UAV, GIS și agricultură de precizie</h3>
                 <p class="muted">Pentru ferme, cercetători și organizații.</p>
                 
@@ -290,7 +306,7 @@
         </div>
     </section>
 
-    <section class="section alt" id="etape">
+    <section class="section" id="etape">
         <div class="wrap">
             <h2>Etapele colaborării</h2>
             <ol class="steps grid three"><li><h3>Trimiteți solicitarea</h3><p>Indicați locația exactă a parcelei sau a parcelelor, cultura, suprafața și evenimentul. Ulterior se stabilesc documentele necesare și condițiile colaborării.</p></li><li><h3>Constatare în teren</h3><p>Verificarea parcelei, măsurători și, când este util, survol cu drona. Datele se analizează împreună cu documentele primite.</p></li><li><h3>Primiți raportul</h3><p>Raportul cuprinde constatările și concluziile. În cauzele din instanță include metoda folosită, hărți și fotografii.</p></li></ol>
@@ -298,26 +314,26 @@
         </div>
     </section>
 
-    <section class="section" id="experienta">
+    <section class="section alt" id="experienta">
         <div class="wrap split">
             <div>
                 <h2>Pregătire și experiență</h2>
 <p>Constatarea în teren, survolul cu drona, analiza datelor și raportul sunt realizate de aceeași persoană.</p>
-                <ul><li>Expert tehnic judiciar, specializarea Agricultură.</li><li>Doctorat în agronomie cu teza de doctorat în fiziologia plantelor (stres abiotic).</li><li> Cadru didactic universitar la Universitatea Lucian Blaga din Sibiu (ULBS), Facultatea de Științe Agricole, Industrie Alimentară și Protecția Mediului.</li><li>Pilot UAV (dronă) certificat de Autoritatea Aeronautică Civilă Română, categoriile A1/A3 și A2.</li><li>Asistență tehnică cu drona pentru control APIA: cartarea pajiștilor montane din Munții Făgăraș.</li><li>Inginer agronom în consultanță agricolă (2020-2022): ridicări topografice, fișe tehnologice, rapoarte pentru APIA, Camere Agricole și primării.</li><li>Membru într-un grantt de cercetare al Academiei Oamenilor de Știință din România (AOȘR) 2026-2027.</li></ul>
+                <ul><li>Expert tehnic judiciar, specializarea Agricultură.</li><li>Doctorat în agronomie cu teza de doctorat în fiziologia plantelor (stres abiotic).</li><li> Cadru didactic universitar la Universitatea Lucian Blaga din Sibiu (ULBS), Facultatea de Științe Agricole, Industrie Alimentară și Protecția Mediului.</li><li>Pilot UAV (dronă) certificat de Autoritatea Aeronautică Civilă Română, categoriile A1/A3 și A2.</li><li>Asistență tehnică cu drona pentru control APIA: cartarea pajiștilor montane din Munții Făgăraș.</li><li>Inginer agronom în consultanță agricolă (2020-2022): ridicări topografice, fișe tehnologice, rapoarte pentru APIA, Camere Agricole și primării.</li><li>Membru într-un grant de cercetare al Academiei Oamenilor de Știință din România (AOȘR) 2026-2027.</li></ul>
                 <p><a href="experiente.html">Vedeți experiențele</a></p>
             </div>
             <img src="APIA/Apia1.jpg" alt="Dronă în zbor deasupra pajiștilor din Munții Făgăraș, cu telecomanda în prim-plan" width="1600" height="1200" loading="lazy">
         </div>
     </section>
 
-    <section class="section alt" id="intrebari">
+    <section class="section" id="intrebari">
         <div class="wrap narrow">
             <h2>Întrebări frecvente</h2>
             <details class="faq"><summary>Când trebuie să vă contactez după o pagubă?</summary><p>Cât mai curând. Urmele se pot schimba repede. După recoltare sau după lucrările de prelucrare a solului, o parte nu mai pot fi constatate.</p></details><details class="faq"><summary>Ce diferență este între expertiza judiciară și cea extrajudiciară?</summary><p>Expertiza judiciară este dispusă într-un proces. Cea extrajudiciară este cerută direct de dumneavoastră, în afara unui proces.</p></details><details class="faq"><summary>Am deja un proces. Pot apela la dumneavoastră?</summary><p>Da. Se poate solicita participarea ca expert parte, cu încuviințarea instanței.</p></details><details class="faq"><summary>Ce date să pregătesc?</summary><p>Locația exactă a parcelei sau a parcelelor, cultura, suprafața, data evenimentului, fotografii și documentele de la asigurător sau instituție, dacă există.</p></details><details class="faq"><summary>Unde vă deplasați?</summary><p>În județele Brașov, Sibiu, Alba, Mureș, Harghita și Covasna. Studiile tehnice se pot realiza pentru toată țara.</p></details><details class="faq"><summary>Cât costă?</summary><p>Depinde de cultură, suprafață, locație și tipul problemei. Costul se stabilește după primirea solicitării.</p></details>
         </div>
     </section>
 
-    <section class="section" id="contact">
+    <section class="section alt" id="contact">
         <div class="wrap narrow">
             <h2>Solicitați o evaluare</h2>
             <p class="muted">Indicați locația parcelei, cultura și ce s-a întâmplat. Documentele necesare și condițiile colaborării se stabilesc după primirea solicitării.</p>
@@ -340,11 +356,22 @@
     <div class="wrap">
         <p>© 2026 Dr. Ing. Tiberiu Drăghici. Expert tehnic judiciar în agricultură. Toate drepturile rezervate.</p>
         <p><a href="mailto:drgtiberiu@gmail.com">drgtiberiu@gmail.com</a></p>
+        <p class="legal"><a href="cookie.html">Politica de cookie-uri</a><a href="confidentialitate.html">Politica de confidențialitate</a><button type="button" class="link-btn" data-cookie-settings>Setări cookie-uri</button></p>
     </div>
 </footer>
 <script data-goatcounter="https://sitepersonal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
-document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
+(()=>{
+    const burger=document.querySelector('.burger');
+    const panel=document.getElementById('panel');
+    const set=open=>{burger.setAttribute('aria-expanded',open);panel.classList.toggle('open',open);};
+    const isOpen=()=>panel.classList.contains('open');
+    burger.addEventListener('click',()=>set(!isOpen()));
+    panel.addEventListener('click',e=>{if(e.target.closest('a'))set(false);});
+    document.addEventListener('click',e=>{if(isOpen()&&!panel.contains(e.target)&&!burger.contains(e.target))set(false);});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&isOpen()){set(false);burger.focus();}});
+    matchMedia('(min-width: 1041px)').addEventListener('change',e=>{if(e.matches)set(false);});
+})();
 const form=document.getElementById('form');
 const status=document.getElementById('status');
 form.addEventListener('submit',async e=>{

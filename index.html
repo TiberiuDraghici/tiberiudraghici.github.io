@@ -337,7 +337,7 @@
         <div class="wrap narrow">
             <h2>Solicitați o evaluare</h2>
             <p class="muted">Indicați locația parcelei, cultura și ce s-a întâmplat. Documentele necesare și condițiile colaborării se stabilesc după primirea solicitării.</p>
-            <form id="form" action="https://formspree.io/f/mdalwkkz" method="POST" data-ok="Solicitarea a fost trimisă. Veți primi răspunsul la datele de contact indicate." data-err="Mesajul nu a fost trimis. Încercați din nou sau scrieți la drgtiberiu@gmail.com.">
+            <form id="form" action="https://formspree.io/f/mdalwkkz" method="POST" data-err="Mesajul nu a fost trimis. Încercați din nou sau scrieți la drgtiberiu@gmail.com.">
                 <div class="field"><label for="nume">Nume și prenume</label><input id="nume" name="nume" type="text" autocomplete="name" required></div>
                 <div class="field"><label for="phone">Telefon de contact</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
                 <div class="field"><label for="email">Email (opțional)</label><input id="email" name="email" type="email" autocomplete="email"></div>
@@ -347,6 +347,10 @@
                 <div class="full"><button class="btn" type="submit">Trimiteți solicitarea</button></div>
                 <p class="status full" id="status" role="status"></p>
             </form>
+            <div class="sent" id="sent" tabindex="-1" hidden>
+                <h3>Solicitarea dumneavoastră a ajuns la mine.</h3>
+                <p>Vă mulțumesc. Vă voi contacta în cel mai scurt timp.</p>
+            </div>
             <p class="note">Datele sunt folosite doar pentru a răspunde solicitării. Formularul este transmis prin serviciul Formspree.</p>
             <p>Email direct: <a href="mailto:drgtiberiu@gmail.com">drgtiberiu@gmail.com</a><br>Zona de deplasare: Regiunea Centru, România</p>
         </div>
@@ -383,7 +387,11 @@ form.addEventListener('submit',async e=>{
         const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
         if(!r.ok) throw new Error();
         form.reset();
-        status.textContent=form.dataset.ok;
+        const sent=document.getElementById('sent');
+        form.hidden=true;
+        sent.hidden=false;
+        sent.focus({preventScroll:true});
+        sent.scrollIntoView({block:'center'});
     }catch(_){
         status.textContent=form.dataset.err;
     }

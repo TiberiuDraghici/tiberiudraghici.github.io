@@ -333,7 +333,7 @@
         <div class="wrap narrow">
             <h2>Request an assessment</h2>
             <p class="muted">State the parcel location, the crop and what happened. The documents needed and the terms of the work are agreed after your request is received.</p>
-            <form id="form" action="https://formspree.io/f/mdalwkkz" method="POST" data-ok="Your request has been sent. You will receive a reply at the contact details provided." data-err="Your message was not sent. Try again or write to drgtiberiu@gmail.com.">
+            <form id="form" action="https://formspree.io/f/mdalwkkz" method="POST" data-err="Your message was not sent. Try again or write to drgtiberiu@gmail.com.">
                 <div class="field"><label for="nume">Full name</label><input id="nume" name="nume" type="text" autocomplete="name" required></div>
                 <div class="field"><label for="phone">Phone (for a call back)</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
                 <div class="field"><label for="email">Email (optional)</label><input id="email" name="email" type="email" autocomplete="email"></div>
@@ -343,6 +343,10 @@
                 <div class="full"><button class="btn" type="submit">Send request</button></div>
                 <p class="status full" id="status" role="status"></p>
             </form>
+            <div class="sent" id="sent" tabindex="-1" hidden>
+                <h3>Your request has reached me.</h3>
+                <p>Thank you. I will contact you as soon as possible.</p>
+            </div>
             <p class="note">Your details are used only to answer your request. The form is sent through Formspree.</p>
             <p>Direct email: <a href="mailto:drgtiberiu@gmail.com">drgtiberiu@gmail.com</a><br>Service area: Central Region, Romania</p>
         </div>
@@ -379,7 +383,11 @@ form.addEventListener('submit',async e=>{
         const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
         if(!r.ok) throw new Error();
         form.reset();
-        status.textContent=form.dataset.ok;
+        const sent=document.getElementById('sent');
+        form.hidden=true;
+        sent.hidden=false;
+        sent.focus({preventScroll:true});
+        sent.scrollIntoView({block:'center'});
     }catch(_){
         status.textContent=form.dataset.err;
     }

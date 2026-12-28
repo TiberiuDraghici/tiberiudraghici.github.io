@@ -1,55 +1,44 @@
 # Dr. Ing. Tiberiu Drăghici
 
-> Doctor inginer agronom, specialist în agricultura de precizie, teledetecție UAV, GIS și sisteme IoT pentru monitorizare fitosanitară. Asistent universitar la Facultatea de Științe Agricole, ULBS Sibiu. Expert tehnic independent (II/PFA) pentru evaluare daune agricole și studii de fezabilitate AFIR/PNRR în Regiunea Centru, România.
+> Expert tehnic judiciar în agricultură și doctor inginer agronom. Asistent universitar la ULBS. Expertiză agricolă, capitole tehnice, teledetecție UAV și GIS.
 
-## Profil profesional
+## Profil
 
-- **Nume:** Dr. Ing. Tiberiu Drăghici
-- **Titluri:** Asist. Univ. Dr. Ing.
-- **Afiliere academică:** Facultatea de Științe Agricole, Industrie Alimentară și Protecția Mediului, Universitatea Lucian Blaga din Sibiu (ULBS)
-- **Specializări principale:** Stres hidric și termic la cultura cartofului (Solanum tuberosum), agricultură de precizie, teledetecție UAV multispectrală, GIS, IoT agricol, modele predictive fitosanitare
-- **Certificări:** Doctorat în Agronomie; Pilot UAV AACR certificat A1/A3 și A2
-- **Locație:** Sibiu, Județul Sibiu, România
-- **Arie de servicii:** Regiunea Centru — Sibiu, Brașov, Alba, Mureș, Harghita, Covasna
-- **Limbi:** Română (nativ), Engleză
-- **Contact:** drgtiberiu@gmail.com | +40 724 612 815
+- Expert tehnic judiciar, specializarea Agricultură (autorizație a Ministerului Justiției)
+- Doctorat în agronomie. Asistent universitar la Universitatea Lucian Blaga din Sibiu (ULBS), Facultatea de Științe Agricole, Industrie Alimentară și Protecția Mediului.
+- Pilot UAV (dronă) certificat de Autoritatea Aeronautică Civilă Română, categoriile A1/A3 și A2.
+- Asistență tehnică cu drona pentru o echipă de control APIA (2026): cartarea unor pajiști montane din Făgăraș, la peste 2.100 m altitudine.
+- Inginer agronom în consultanță agricolă (2020-2022): ridicări topografice, fișe tehnologice, rapoarte pentru APIA, Camere Agricole și primării.
+- Grant al Academiei Oamenilor de Știință din România (AOȘR) 2026-2027, câștigat și în derulare: platformă de predicție și avertizare pentru mana cartofului.
+- Arie: județele Brașov, Sibiu, Alba, Mureș, Harghita și Covasna. Studii tehnice în toată țara.
+- Contact: drgtiberiu@gmail.com
 
-## Pagini principale
+## Servicii
 
-- [Pagina principală — profil și servicii](https://tiberiudraghici.github.io/): Hub central cu serviciile profesionale și competențele tehnice
-- [Experiențe și proiecte](https://tiberiudraghici.github.io/experiente.html): Timeline cu proiectele de cercetare și aplicații tehnice
+- **Expertiză tehnică agricolă**: Judiciară și extrajudiciară, inclusiv evaluarea daunelor. Pentru fermieri, asigurători, instituții și avocați. Livrabile: raport de expertiză sau de constatare; estimarea pierderilor de producție; hărți ale suprafeței afectate, când cazul cere survol.
+- **Capitole tehnice în studii de fezabilitate**: AFIR, PNRR și fonduri private. Pentru fermieri, firme de consultanță și proiectanți. Livrabile: caracterizare pedoclimatică și evaluarea riscului de secetă, îngheț și grindină; evaluarea tehnologiei de producție propuse; modele de producție și scenarii climatice.
+- **Teledetecție UAV, GIS și agricultură de precizie**: Pentru ferme, cercetători și organizații. Livrabile: hărți multispectrale și indici de vegetație aleși în funcție de obiectivele urmărite (de exemplu NDVI, NDRE); cartografierea variabilității parcelelor și a zonelor de stres; recomandări pentru aplicarea diferențiată a inputurilor (semințe, îngrășăminte, tratamente), când acestea fac parte din obiective.
 
-## Servicii profesionale
+## Pagini
 
-- **Evaluare daune agricole pentru companii de asigurări** — Diagnoză fiziologică riguroasă pentru daune cauzate de secetă, arșiță, grindină sau îngheț. Rapoarte de constatare conforme normelor, prin metodologii științifice și teledetecție UAV. Acoperire: Regiunea Centru, România.
+- [Pagina principală](https://tiberiudraghici.github.io/): servicii, etapele colaborării și întrebări frecvente
+- [Experiență și proiecte](https://tiberiudraghici.github.io/experiente.html): proiecte de teren, cercetare și publicații
+- [English version](https://tiberiudraghici.github.io/en/): services, process and FAQ
+- [Experience and projects (English)](https://tiberiudraghici.github.io/en/experiences.html): field work, research and publications
 
-- **Capitol tehnic în studii de fezabilitate AFIR / PNRR / fonduri private** — Subcontractare pentru firme de consultanță și proiectanți. Livrabile: caracterizare pedoclimatică, evaluare risc abiotic, justificare tehnologie de producție, modele de producție și scenarii climatice.
+## Întrebări frecvente
 
-- **Teledetecție UAV multispectrală și cercetare aplicată** — Zboruri UAV multispectrale (pilot certificat AACR A1/A3, A2), procesare imagini în Pix4D, Agisoft Metashape, DJI Terra, generare hărți NDVI / NDRE și alți indici de vegetație, cartografierea variabilității parcelelor, identificarea zonelor de stres pentru optimizarea aplicării inputurilor.
+- Când se solicită evaluarea după o pagubă? Cât mai curând. După recoltare sau după lucrările de prelucrare a solului, o parte din urme nu mai pot fi constatate.
+- Care este diferența dintre expertiza judiciară și cea extrajudiciară? Cea judiciară este dispusă într-un proces. Cea extrajudiciară este cerută direct de beneficiar.
+- Se poate participa într-un proces deja deschis? Da, ca expert parte, cu încuviințarea instanței.
+- Cât costă? Costul depinde de cultură, suprafață, locație și tipul problemei și se stabilește după primirea solicitării.
 
-- **Consultanță IoT agricol** — Proiectare și implementare sisteme Arduino / ESP32 / ESP8266 / LoRa pentru monitorizare meteorologică și fiziologică în câmp.
+## English summary
 
-## Proiecte de cercetare
+Dr. Eng. Tiberiu Drăghici is a Judicial Technical Expert in Agriculture (specialization Agriculture, authorized by the Ministry of Justice of Romania) with a PhD in agronomy, and an Assistant Lecturer at Lucian Blaga University of Sibiu.
 
-- **Platformă low-cost Arduino/ESP8266 pentru inducerea controlată a stresului hidric la cartof** — Sistem automatizat pentru genotipurile Salad Blue și Productiv, cu protocol ANOVA two-way pentru analiza diferențierii varietale. Lucrare în pregătire pentru publicare.
+- Agricultural technical expertise: court and out-of-court, including crop damage assessment.
+- Technical chapters for feasibility studies: AFIR, PNRR and private funding.
+- UAV remote sensing, GIS and precision agriculture.
 
-- **Platformă de Predicție Multi-Risc pentru Malus domestica** — Platformă AgTech integrată pentru livezi de măr: stație meteo Davis Vantage Pro 2 Plus (WeeWX/SQLite), prognoze OpenWeatherMap, LLM inference engine. Module fitosanitare implementate: Venturia inaequalis (model A-scab Rossi 2007), Podosphaera leucotricha (model Xu 1999), Monilinia fructigena (Xu & Robinson 2000). Index Stres Abiotic (ISA) pe patru straturi: termic, hidric, radiativ, eolian.
-
-- **Sistem suport decizional pentru Phytophthora infestans** — Abordare neuro-simbolică pentru predicția mana cartofului. Propunere de grant AOSR TEAMS IV 2026–2027.
-
-## Stack tehnic
-
-- **UAV & Teledetecție:** Pix4D, Agisoft Metashape, DJI Terra, QGIS
-- **Hardware embedded:** Arduino, ESP32, ESP8266, LoRa, Raspberry Pi 4
-- **Senzoristică:** Davis Vantage Pro 2 Plus, AS7265x/AS7262/AS7263 spectral sensors, sensori sol, leaf wetness sensors
-- **Software & DSS:** Node-RED, WeeWX, SQLite, Python, modele predictive fitosanitare
-
-## Topic-uri și entități cheie
-
-Solanum tuberosum, Malus domestica, Venturia inaequalis, Phytophthora infestans, Podosphaera leucotricha, Monilinia fructigena, NDVI, NDRE, BBCH, Mills model, A-scab Rossi 2007, Xu 1999, PODEM, ADEM, agricultură de precizie, precision agriculture, UAV remote sensing, sisteme suport decizional agricol (DSS), studii de fezabilitate AFIR, PNRR, evaluare daune agricole, Regiunea Centru România, ULBS Sibiu.
-
-## Optional
-
-- [Curriculum vitae detaliat](https://tiberiudraghici.github.io/despre/cv/) — *în construcție*
-- [Publicații cu DOI](https://tiberiudraghici.github.io/publicatii/) — *în construcție*
-- [Glosar tehnic AgTech](https://tiberiudraghici.github.io/glosar/) — *în construcție*
+Service area: Brașov, Sibiu, Alba, Mureș, Harghita and Covasna counties. Technical studies for the whole of Romania. Contact: drgtiberiu@gmail.com

@@ -1,858 +1,367 @@
 <!DOCTYPE html>
-<html lang="ro" class="scroll-smooth">
+<html lang="ro">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- ============================ SEO ESSENTIALS ============================ -->
-    <title>Dr. Ing. Tiberiu Drăghici | Specialist Tehnic Agricol – Sibiu</title>
-    <meta name="description" content="Dr. Ing. Tiberiu Drăghici – specialist tehnic agricol din Sibiu. Evaluare daune agricole pentru companii de asigurări, capitol tehnic în studii de fezabilitate, teledetecție UAV și analiză GIS în Regiunea Centru.">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <title>Expert tehnic judiciar în agricultură · Tiberiu Drăghici</title>
+    <meta name="description" content="Expertiză tehnică agricolă judiciară și extrajudiciară, cu evaluări de teren. Daune agricole, capitole tehnice, teledetecție UAV și GIS în Regiunea Centru.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="Dr. Ing. Tiberiu Drăghici">
     <link rel="canonical" href="https://tiberiudraghici.github.io/">
-
-    <!-- Hreflang -->
     <link rel="alternate" hreflang="ro" href="https://tiberiudraghici.github.io/">
     <link rel="alternate" hreflang="en" href="https://tiberiudraghici.github.io/en/">
     <link rel="alternate" hreflang="x-default" href="https://tiberiudraghici.github.io/">
-
-    <!-- Geo Targeting -->
-    <meta name="geo.region" content="RO-SB">
-    <meta name="geo.placename" content="Sibiu">
-    <meta name="geo.position" content="45.7983;24.1256">
-    <meta name="ICBM" content="45.7983, 24.1256">
-
-    <!-- Theme & PWA -->
-    <meta name="theme-color" content="#1b3022">
+    <meta name="theme-color" content="#0F172A">
     <link rel="manifest" href="/manifest.json">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-    <!-- ============================ OPEN GRAPH ============================ -->
     <meta property="og:type" content="profile">
     <meta property="og:site_name" content="Dr. Ing. Tiberiu Drăghici">
-    <meta property="og:title" content="Dr. Ing. Tiberiu Drăghici | Specialist în agricultură">
-    <meta property="og:description" content="Evaluare daune agricole, studii de fezabilitate și teledetecție UAV în Regiunea Centru. Doctor inginer, specialist în agricultura de precizie.">
-    <meta property="og:image" content="https://tiberiudraghici.github.io/Prezentare.jpg">
-    <meta property="og:image:width" content="600">
-    <meta property="og:image:height" content="600">
-    <meta property="og:image:alt" content="Dr. Ing. Tiberiu Drăghici, specialist agricol Sibiu">
+    <meta property="og:title" content="Expert tehnic judiciar în agricultură · Tiberiu Drăghici">
+    <meta property="og:description" content="Expertiză tehnică agricolă judiciară și extrajudiciară, cu evaluări de teren. Daune agricole, capitole tehnice, teledetecție UAV și GIS în Regiunea Centru.">
     <meta property="og:url" content="https://tiberiudraghici.github.io/">
     <meta property="og:locale" content="ro_RO">
-    <meta property="profile:first_name" content="Tiberiu">
-    <meta property="profile:last_name" content="Drăghici">
-
-    <!-- ============================ TWITTER CARD ============================ -->
+    <meta property="og:image" content="https://tiberiudraghici.github.io/Prezentare.jpg">
+    <meta property="og:image:alt" content="Dr. Ing. Tiberiu Drăghici, expert tehnic judiciar în agricultură">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Dr. Ing. Tiberiu Drăghici | Specialist Tehnic Agricol – Sibiu">
-    <meta name="twitter:description" content="Evaluare daune, studii de fezabilitate, teledetecție UAV — Regiunea Centru.">
+    <meta name="twitter:title" content="Expert tehnic judiciar în agricultură · Tiberiu Drăghici">
+    <meta name="twitter:description" content="Expertiză tehnică agricolă judiciară și extrajudiciară, cu evaluări de teren. Daune agricole, capitole tehnice, teledetecție UAV și GIS în Regiunea Centru.">
     <meta name="twitter:image" content="https://tiberiudraghici.github.io/Prezentare.jpg">
-    <meta name="twitter:image:alt" content="Dr. Ing. Tiberiu Drăghici, specialist agricol Sibiu">
-
-    <!-- ============================ FONTS ============================ -->
+    <meta name="twitter:image:alt" content="Dr. Ing. Tiberiu Drăghici, expert tehnic judiciar în agricultură">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'tech-green': '#1b3022',
-                        'organic-beige': '#fdfaf5',
-                        'accent-green': '#2d5a27',
-                        'soft-gold': '#c5a059',
-                    },
-                    fontFamily: {
-                        serif: ['"DM Serif Display"', 'Georgia', 'serif'],
-                        sans: ['"DM Sans"', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-
-    <style>
-        body { font-family: 'DM Sans', sans-serif; }
-        h1, h2, .serif { font-family: 'DM Serif Display', serif; }
-
-        .glass-card {
-            background: rgba(255, 255, 255, 0.85);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.4);
-        }
-        .hero-gradient {
-            background: linear-gradient(135deg, #1b3022 0%, #2d5a27 60%, #3d7a36 100%);
-        }
-
-        .fade-up {
-            opacity: 0;
-            transform: translateY(24px);
-            transition: opacity 0.6s ease, transform 0.6s ease;
-        }
-        .fade-up.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        .section-line {
-            width: 48px;
-            height: 3px;
-            background: linear-gradient(90deg, #2d5a27, #c5a059);
-            border-radius: 2px;
-            margin: 0 auto 2rem;
-        }
-
-        .service-card {
-            transition: transform 0.25s ease, box-shadow 0.25s ease;
-        }
-        .service-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 16px 40px rgba(27,48,34,0.12);
-        }
-
-        .instrument-badge {
-            border: 1px solid rgba(45,90,39,0.2);
-            transition: background 0.2s, border-color 0.2s;
-        }
-        .instrument-badge:hover {
-            background: rgba(45,90,39,0.06);
-            border-color: rgba(45,90,39,0.5);
-        }
-
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0,0,0,0);
-            white-space: nowrap;
-            border: 0;
-        }
-        .sr-only.focus\:not-sr-only:focus {
-            position: static;
-            width: auto;
-            height: auto;
-            margin: 0;
-            overflow: visible;
-            clip: auto;
-            white-space: normal;
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .fade-up,
-            .service-card,
-            .instrument-badge {
-                transition: none !important;
-                animation: none !important;
-            }
-            .fade-up {
-                opacity: 1;
-                transform: none;
-            }
-            html { scroll-behavior: auto; }
-        }
-    </style>
-
-    <!-- ============================ SCHEMA.ORG JSON-LD ============================ -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://tiberiudraghici.github.io/#person",
+      "name": "Tiberiu Drăghici",
+      "honorificPrefix": "Dr. Ing.",
+      "jobTitle": [
+        "Expert tehnic judiciar în agricultură",
+        "Asistent universitar"
+      ],
+      "sameAs": [
+        "https://orcid.org/0009-0008-7763-7380",
+        "https://scholar.google.com/citations?user=U3QXDE4AAAAJ&hl=en"
+      ],
+      "description": "Expert tehnic judiciar în agricultură și doctor inginer agronom. Asistent universitar la ULBS. Expertiză agricolă, capitole tehnice, teledetecție UAV și GIS.",
+      "url": "https://tiberiudraghici.github.io/",
+      "email": "drgtiberiu@gmail.com",
+      "image": "https://tiberiudraghici.github.io/Prezentare.jpg",
+      "knowsLanguage": [
+        "ro",
+        "en"
+      ],
+      "worksFor": {
+        "@id": "https://tiberiudraghici.github.io/#ulbs"
+      },
+      "alumniOf": {
+        "@id": "https://tiberiudraghici.github.io/#ulbs"
+      },
+      "hasCredential": [
         {
-          "@type": "Person",
-          "@id": "https://tiberiudraghici.github.io/#person",
-          "name": "Tiberiu Drăghici",
-          "givenName": "Tiberiu",
-          "familyName": "Drăghici",
-          "honorificPrefix": "Dr. Ing.",
-          "honorificSuffix": "PhD",
-          "alternateName": ["Tibi Drăghici", "Dr. Tiberiu Drăghici"],
-          "jobTitle": "Asistent universitar doctor inginer",
-          "description": "Doctor inginer în agronomie, specialist în agricultura de precizie, teledetecție UAV, GIS și sisteme IoT pentru monitorizare fitosanitară. Asistent universitar la ULBS, expert tehnic independent pentru evaluare daune agricole și studii de fezabilitate.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://tiberiudraghici.github.io/Prezentare.jpg",
-            "width": 600,
-            "height": 600,
-            "caption": "Dr. Ing. Tiberiu Drăghici, specialist agricol Sibiu"
-          },
-          "url": "https://tiberiudraghici.github.io/",
-          "email": "drgtiberiu@gmail.com",
-          "gender": "Male",
-          "nationality": { "@type": "Country", "name": "Romania" },
-          "knowsLanguage": ["ro", "en"],
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Sibiu",
-            "addressRegion": "Sibiu",
-            "addressCountry": "RO"
-          },
-          "worksFor": { "@id": "https://tiberiudraghici.github.io/#ulbs" },
-          "affiliation": { "@id": "https://tiberiudraghici.github.io/#ulbs" },
-          "alumniOf": { "@id": "https://tiberiudraghici.github.io/#ulbs" },
-          "hasOccupation": [
-            {
-              "@type": "Occupation",
-              "name": "Asistent universitar — Agronomie",
-              "occupationLocation": { "@id": "https://tiberiudraghici.github.io/#ulbs" },
-              "skills": "Fiziologia plantelor; Stres hidric și termic; Cultura cartofului; Agricultură de precizie"
-            },
-            {
-              "@type": "Occupation",
-              "name": "Expert tehnic agricol independent (II/PFA)",
-              "skills": "Evaluare daune agricole; Capitol tehnic în studii de fezabilitate; Teledetecție UAV; Analiză GIS; Senzoristică IoT agricolă"
-            }
-          ],
-          "hasCredential": [
-            {
-              "@type": "EducationalOccupationalCredential",
-              "credentialCategory": "degree",
-              "educationalLevel": "Doctorate",
-              "name": "Doctorat în Agronomie",
-              "recognizedBy": { "@id": "https://tiberiudraghici.github.io/#ulbs" }
-            },
-            {
-              "@type": "EducationalOccupationalCredential",
-              "credentialCategory": "license",
-              "name": "Pilot UAV certificat AACR — A1/A3 și A2",
-              "recognizedBy": {
-                "@type": "Organization",
-                "name": "Autoritatea Aeronautică Civilă Română",
-                "url": "https://www.caa.ro/"
-              }
-            }
-          ],
-          "knowsAbout": [
-            "Agricultură de precizie",
-            "Precision Agriculture",
-            "Teledetecție UAV",
-            "UAV Remote Sensing",
-            "Sisteme Informatice Geografice (GIS)",
-            "Cultura cartofului",
-            "Solanum tuberosum",
-            "Stres hidric la plante",
-            "Stres termic la plante",
-            "Fiziologia plantelor",
-            "Phytophthora infestans",
-            "Venturia inaequalis",
-            "Modele predictive fitosanitare",
-            "Senzoristică agricolă IoT",
-            "Arduino",
-            "ESP32",
-            "ESP8266",
-            "Procesare imagini multispectrale",
-            "Indici de vegetație (NDVI, NDRE)",
-            "Evaluare daune agricole",
-            "Studii de fezabilitate AFIR",
-            "Fonduri europene agricultură",
-            "AgTech",
-            "Sisteme suport decizional agricol",
-            "Decision Support Systems agriculture"
-          ],
-          "areaServed": [
-            { "@type": "AdministrativeArea", "name": "Regiunea Centru" },
-            { "@type": "AdministrativeArea", "name": "Județul Sibiu" },
-            { "@type": "AdministrativeArea", "name": "Județul Brașov" },
-            { "@type": "AdministrativeArea", "name": "Județul Alba" },
-            { "@type": "AdministrativeArea", "name": "Județul Mureș" },
-            { "@type": "AdministrativeArea", "name": "Județul Harghita" },
-            { "@type": "AdministrativeArea", "name": "Județul Covasna" },
-            { "@type": "Country", "name": "România" }
-          ]
-        },
-        {
-          "@type": "CollegeOrUniversity",
-          "@id": "https://tiberiudraghici.github.io/#ulbs",
-          "name": "Universitatea Lucian Blaga din Sibiu — Facultatea de Științe Agricole, Industrie Alimentară și Protecția Mediului",
-          "alternateName": "ULBS",
-          "url": "https://saiapm.ulbsibiu.ro/",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Sibiu",
-            "addressCountry": "RO"
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "license",
+          "name": "Expert tehnic judiciar, specializarea Agricultură",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Ministerul Justiției"
           }
         },
         {
-          "@type": "ProfilePage",
-          "@id": "https://tiberiudraghici.github.io/#profilepage",
-          "url": "https://tiberiudraghici.github.io/",
-          "name": "Dr. Ing. Tiberiu Drăghici | Specialist Tehnic Agricol – Sibiu",
-          "description": "Pagina oficială a Dr. Ing. Tiberiu Drăghici — specialist tehnic agricol, agricultură de precizie, teledetecție UAV și expertiză agronomică în Regiunea Centru.",
-          "inLanguage": "ro-RO",
-          "isPartOf": { "@id": "https://tiberiudraghici.github.io/#website" },
-          "mainEntity": { "@id": "https://tiberiudraghici.github.io/#person" },
-          "primaryImageOfPage": {
-            "@type": "ImageObject",
-            "url": "https://tiberiudraghici.github.io/Prezentare.jpg"
-          },
-          "dateModified": "2026-05-26"
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "license",
+          "name": "Pilot UAV certificat AACR (A1/A3, A2)",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Autoritatea Aeronautică Civilă Română"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Expertiză tehnică agricolă",
+        "Capitole tehnice în studii de fezabilitate",
+        "Teledetecție UAV, GIS și agricultură de precizie"
+      ]
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "@id": "https://tiberiudraghici.github.io/#ulbs",
+      "name": "Universitatea Lucian Blaga din Sibiu",
+      "alternateName": "ULBS",
+      "url": "https://saiapm.ulbsibiu.ro/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tiberiudraghici.github.io/#website",
+      "url": "https://tiberiudraghici.github.io/",
+      "name": "Dr. Ing. Tiberiu Drăghici",
+      "publisher": {
+        "@id": "https://tiberiudraghici.github.io/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://tiberiudraghici.github.io/#page",
+      "url": "https://tiberiudraghici.github.io/",
+      "name": "Expert tehnic judiciar în agricultură · Tiberiu Drăghici",
+      "description": "Expertiză tehnică agricolă judiciară și extrajudiciară, cu evaluări de teren. Daune agricole, capitole tehnice, teledetecție UAV și GIS în Regiunea Centru.",
+      "inLanguage": "ro",
+      "isPartOf": {
+        "@id": "https://tiberiudraghici.github.io/#website"
+      },
+      "mainEntity": {
+        "@id": "https://tiberiudraghici.github.io/#person"
+      },
+      "dateModified": "2026-12-28"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://tiberiudraghici.github.io/#s1",
+      "name": "Expertiză tehnică agricolă",
+      "description": "Judiciară și extrajudiciară, inclusiv evaluarea daunelor. Pentru fermieri, asigurători, instituții și avocați.",
+      "provider": {
+        "@id": "https://tiberiudraghici.github.io/#person"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Regiunea Centru, România"
+      },
+      "serviceType": "Expertiză tehnică agricolă",
+      "url": "https://tiberiudraghici.github.io/#s1"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://tiberiudraghici.github.io/#s2",
+      "name": "Capitole tehnice în studii de fezabilitate",
+      "description": "Caracterizare pedoclimatică, evaluarea riscurilor și a tehnologiei de producție propuse, pentru proiecte AFIR, PNRR și fonduri private.",
+      "provider": {
+        "@id": "https://tiberiudraghici.github.io/#person"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "România"
+      },
+      "serviceType": "Capitole tehnice în studii de fezabilitate",
+      "url": "https://tiberiudraghici.github.io/#s2"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://tiberiudraghici.github.io/#s3",
+      "name": "Teledetecție UAV, GIS și agricultură de precizie",
+      "description": "Hărți multispectrale, indici de vegetație și cartografierea variabilității parcelelor. Pentru ferme, cercetători și organizații.",
+      "provider": {
+        "@id": "https://tiberiudraghici.github.io/#person"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Regiunea Centru, România"
+      },
+      "serviceType": "Teledetecție UAV, GIS și agricultură de precizie",
+      "url": "https://tiberiudraghici.github.io/#s3"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tiberiudraghici.github.io/#faq",
+      "inLanguage": "ro",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Când trebuie să vă contactez după o pagubă?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cât mai curând. Urmele se pot schimba repede. După recoltare sau după lucrările de prelucrare a solului, o parte nu mai pot fi constatate."
+          }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://tiberiudraghici.github.io/#website",
-          "url": "https://tiberiudraghici.github.io/",
-          "name": "Dr. Ing. Tiberiu Drăghici — Specialist Tehnic Agricol",
-          "publisher": { "@id": "https://tiberiudraghici.github.io/#person" },
-          "inLanguage": "ro-RO"
+          "@type": "Question",
+          "name": "Ce diferență este între expertiza judiciară și cea extrajudiciară?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Expertiza judiciară este dispusă într-un proces. Cea extrajudiciară este cerută direct de dumneavoastră, în afara unui proces."
+          }
         },
         {
-          "@type": "ProfessionalService",
-          "@id": "https://tiberiudraghici.github.io/#service-evaluare-daune",
-          "name": "Evaluare daune agricole pentru companii de asigurări",
-          "serviceType": "Evaluare daune agricole",
-          "provider": { "@id": "https://tiberiudraghici.github.io/#person" },
-          "areaServed": { "@type": "AdministrativeArea", "name": "Regiunea Centru, România" },
-          "description": "Evaluare riguroasă a daunelor provocate de secetă, arșiță, grindină sau îngheț, prin metodologii științifice. Diagnoză fiziologică, teledetecție și rapoarte conforme normelor pentru asigurători.",
-          "audience": { "@type": "BusinessAudience", "audienceType": "Companii de asigurări" }
+          "@type": "Question",
+          "name": "Am deja un proces. Pot apela la dumneavoastră?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da. Se poate solicita participarea ca expert parte, cu încuviințarea instanței."
+          }
         },
         {
-          "@type": "ProfessionalService",
-          "@id": "https://tiberiudraghici.github.io/#service-fezabilitate",
-          "name": "Capitol tehnic în studii de fezabilitate AFIR/PNRR",
-          "serviceType": "Consultanță agronomică pentru documentații de investiții",
-          "provider": { "@id": "https://tiberiudraghici.github.io/#person" },
-          "areaServed": { "@type": "Country", "name": "România" },
-          "description": "Capitole tehnice agronomice pentru documentații de investiții (PNRR, AFIR, fonduri private). Caracterizare pedoclimatică, evaluare risc abiotic și analiză tehnologică.",
-          "audience": { "@type": "BusinessAudience", "audienceType": "Firme de consultanță și proiectanți" }
+          "@type": "Question",
+          "name": "Ce date să pregătesc?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Locația exactă a parcelei sau a parcelelor, cultura, suprafața, data evenimentului, fotografii și documentele de la asigurător sau alte instituții, dacă există."
+          }
         },
         {
-          "@type": "ProfessionalService",
-          "@id": "https://tiberiudraghici.github.io/#service-uav",
-          "name": "Teledetecție UAV multispectrală și cercetare aplicată",
-          "serviceType": "Servicii de teledetecție agricolă",
-          "provider": { "@id": "https://tiberiudraghici.github.io/#person" },
-          "areaServed": { "@type": "AdministrativeArea", "name": "Regiunea Centru, România" },
-          "description": "Zboruri UAV multispectrale, procesare imagini, cartografierea variabilității parcelelor și identificarea zonelor de stres pentru optimizarea inputurilor.",
-          "audience": { "@type": "BusinessAudience", "audienceType": "Fermieri, cercetători, ONG-uri" }
+          "@type": "Question",
+          "name": "Unde vă deplasați?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "În județele Brașov, Sibiu, Alba, Mureș, Harghita și Covasna. Studiile tehnice se pot realiza pentru toată țara."
+          }
         },
         {
-          "@type": "ResearchProject",
-          "@id": "https://tiberiudraghici.github.io/#research-cartof",
-          "name": "Platformă low-cost Arduino/ESP8266 pentru inducerea controlată a stresului hidric la cartof (genotipurile Salad Blue și Productiv)",
-          "alternateName": "Controlled Water Stress Induction Platform — Solanum tuberosum",
-          "description": "Sistem automatizat de inducere a stresului hidric controlat și evaluare a răspunsului fiziologic la cartof, integrând senzori sol, dataloggere ESP8266 și protocol ANOVA two-way pentru analiza diferențierii varietale.",
-          "url": "https://tiberiudraghici.github.io/experiente.html",
-          "author": { "@id": "https://tiberiudraghici.github.io/#person" },
-          "founder": { "@id": "https://tiberiudraghici.github.io/#person" },
-          "memberOf": { "@id": "https://tiberiudraghici.github.io/#ulbs" },
-          "about": [
-            "Solanum tuberosum",
-            "Stres hidric controlat",
-            "Fiziologia plantelor",
-            "Arduino",
-            "ESP8266",
-            "Agricultură de precizie"
-          ]
-        },
-        {
-          "@type": "ResearchProject",
-          "@id": "https://tiberiudraghici.github.io/#research-livada",
-          "name": "Platformă de Predicție Multi-Risc pentru Malus domestica",
-          "description": "Platformă AgTech integrată pentru livezi de măr, ce combină stație meteo Davis Vantage Pro 2 Plus (WeeWX/SQLite), prognoze OpenWeatherMap și LLM inference, cu module fitosanitare pentru Venturia inaequalis (model A-scab Rossi 2007), Podosphaera leucotricha (model Xu 1999) și Monilinia fructigena (Xu & Robinson 2000), plus un Index Stres Abiotic (ISA) pe patru straturi: termic, hidric, radiativ și eolian.",
-          "url": "https://tiberiudraghici.github.io/experiente.html",
-          "author": { "@id": "https://tiberiudraghici.github.io/#person" },
-          "founder": { "@id": "https://tiberiudraghici.github.io/#person" },
-          "about": [
-            "Malus domestica",
-            "Venturia inaequalis",
-            "Podosphaera leucotricha",
-            "Monilinia fructigena",
-            "Modele predictive fitosanitare",
-            "Decision Support Systems",
-            "Precision Horticulture"
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://tiberiudraghici.github.io/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Cine face evaluare daune agricole în Regiunea Centru / Sibiu?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Dr. Ing. Tiberiu Drăghici, doctor inginer agronom și expert tehnic independent (II/PFA) cu sediul în Sibiu, oferă rapoarte de constatare daune agricole pentru companii de asigurări, prin metodologii științifice — diagnoză fiziologică, teledetecție UAV și analiză GIS — în județele Sibiu, Brașov, Alba, Mureș, Harghita și Covasna."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Ce este capitolul tehnic într-un studiu de fezabilitate agricol?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Capitolul tehnic dintr-un studiu de fezabilitate agricol (AFIR, PNRR, fonduri private) cuprinde caracterizarea pedoclimatică a amplasamentului, evaluarea riscurilor abiotice (secetă, îngheț, grindină), justificarea tehnologiei de producție propuse, modele de producție și scenarii climatice. Dr. Ing. Drăghici furnizează aceste capitole ca subcontractor pentru firme de consultanță."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Ce servicii de teledetecție UAV sunt disponibile pentru fermieri?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Zboruri UAV multispectrale cu pilot certificat AACR (A1/A3, A2), procesare imagini în Pix4D, Agisoft Metashape sau DJI Terra, generare de hărți NDVI și alți indici de vegetație, cartografierea variabilității parcelelor și identificarea zonelor de stres pentru optimizarea aplicării inputurilor."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Care este expertiza Dr. Ing. Tiberiu Drăghici?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Doctor inginer în agronomie, specializat în stresul hidric și termic la cultura cartofului, agricultură de precizie, teledetecție UAV, GIS și sisteme IoT pentru monitorizare fitosanitară. Asistent universitar la Facultatea de Științe Agricole ULBS Sibiu și expert tehnic independent."
-              }
-            }
-          ]
-        },
-        {
-          "@type": "BreadcrumbList",
-          "@id": "https://tiberiudraghici.github.io/#breadcrumb",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Acasă", "item": "https://tiberiudraghici.github.io/" }
-          ]
+          "@type": "Question",
+          "name": "Cât costă?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depinde de cultură, suprafață, locație și tipul problemei. Costul se stabilește după clarificarea tuturor detaliilor."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 </head>
-
-<body class="bg-organic-beige text-slate-800 leading-relaxed">
-
-    <!-- Skip-link pentru accesibilitate și screen-readers -->
-    <a href="#main-content" class="sr-only focus:not-sr-only">Sari la conținut</a>
-
-    <!-- ============================ NAVIGAȚIE ============================ -->
-    <nav class="fixed w-full z-50 glass-card border-b border-emerald-100" aria-label="Navigație principală">
-        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="flex items-center space-x-3">
-                <!-- Comutator de limbă -->
-                <div class="flex items-center text-xs font-bold rounded-lg overflow-hidden border border-accent-green/30 shrink-0" role="group" aria-label="Selector de limbă">
-                    <a href="index.html" aria-current="true" class="px-2 py-1 bg-accent-green text-white">RO</a>
-                    <a href="en/index.html" hreflang="en" aria-label="Switch to English version" class="px-2 py-1 text-accent-green hover:bg-emerald-50 transition-colors">EN</a>
-                </div>
-                <div class="flex items-center space-x-2">
-                    <div class="w-8 h-8 bg-accent-green rounded-full flex items-center justify-center text-white font-bold text-xs" aria-hidden="true">TD</div>
-                    <span class="font-bold text-accent-green tracking-tight">Dr. Ing. Tiberiu Drăghici</span>
-                </div>
-            </div>
-
-            <div class="hidden md:flex space-x-8 text-sm font-semibold uppercase tracking-wider text-accent-green/80 items-center">
-                <a href="index.html" aria-current="page" class="hover:text-accent-green transition-colors">Acasă</a>
-                <a href="#instrumente" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Instrumente</a>
-                <a href="#servicii" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Servicii</a>
-                <a href="experiente.html" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Experiențe</a>
-                <a href="https://www.upwork.com/freelancers/~01bc0040b4eaa3fdcf?mp_source=share" target="_blank" rel="noopener noreferrer" aria-label="Vezi profilul Upwork al Dr. Ing. Tiberiu Drăghici" class="flex items-center gap-1.5 px-4 py-2 bg-[#14a800] text-white rounded-lg hover:bg-[#108a00] transition-all normal-case">
-                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>
-                    Upwork
-                </a>
-                <a href="index.html#contact" class="px-4 py-2 bg-accent-green text-white rounded-lg hover:bg-emerald-600 transition-all">Contact</a>
-            </div>
-
-            <button id="mobile-menu-btn" class="md:hidden text-accent-green hover:text-emerald-600 focus:outline-none" aria-label="Deschide meniu" aria-expanded="false" aria-controls="mobile-menu">
-                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                </svg>
-            </button>
+<body>
+<a class="skip" href="#main">Sari la conținut</a>
+<header class="top">
+    <div class="wrap">
+        <a class="brand" href="index.html">Dr. Ing. Tiberiu Drăghici</a>
+        <div class="right">
+            <nav class="nav"><a href="#servicii">Servicii</a><a href="#etape">Etape</a><a href="#experienta">Experiență</a><a href="#intrebari">Întrebări</a><a class="btn btn-small" href="#contact">Solicitați o evaluare</a></nav>
+            <div class="lang"><a href="index.html" hreflang="ro" aria-current="true">RO</a><a href="en/index.html" hreflang="en">EN</a></div>
+            <details class="menu"><summary>Meniu</summary><div><a href="#servicii">Servicii</a><a href="#etape">Etape</a><a href="#experienta">Experiență</a><a href="#intrebari">Întrebări</a><a class="btn btn-small" href="#contact">Solicitați o evaluare</a></div></details>
         </div>
-
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-emerald-100 absolute w-full shadow-lg">
-            <div class="flex flex-col px-6 py-4 space-y-4 text-sm font-semibold uppercase tracking-wider text-accent-green/80 text-center">
-                <a href="index.html" aria-current="page" class="hover:text-accent-green transition-colors">Acasă</a>
-                <a href="#instrumente" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Instrumente</a>
-                <a href="#servicii" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Servicii</a>
-                <a href="experiente.html" class="hover:text-tech-green transition-colors py-1 border-b-2 border-transparent hover:border-accent-green">Experiențe</a>
-                <a href="https://www.upwork.com/freelancers/~01bc0040b4eaa3fdcf?mp_source=share" target="_blank" rel="noopener noreferrer" aria-label="Vezi profilul Upwork al Dr. Ing. Tiberiu Drăghici" class="flex items-center justify-center gap-1.5 px-4 py-2 bg-[#14a800] text-white rounded-lg hover:bg-[#108a00] transition-all normal-case">
-                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>
-                    Upwork
-                </a>
-                <a href="index.html#contact" class="px-4 py-2 bg-accent-green text-white rounded-lg hover:bg-emerald-600 transition-all">Contact</a>
+    </div>
+</header>
+<main id="main">
+    <section class="hero">
+        <div class="wrap">
+            <div>
+                <p class="role">Expert tehnic judiciar în agricultură</p>
+                <h1>Expertiză tehnică agricolă și evaluări de teren</h1>
+                <p class="lead">Pagubele produse de secetă, arșiță, grindină, îngheț sau alte evenimente sunt constatate în teren și documentate în rapoarte tehnice. Expertize judiciare și extrajudiciare în Regiunea Centru.</p>
+                <div class="actions"><a class="btn" href="#contact">Solicitați o evaluare</a><a href="#servicii">Vedeți serviciile</a></div>
+                <p class="muted">Expert tehnic judiciar și extrajudiciar, autorizat de Ministerul Justiției, specializarea Agricultură.</p>
             </div>
+            <img src="Prezentare.jpg" alt="Dr. Ing. Tiberiu Drăghici, expert tehnic judiciar în agricultură" width="1536" height="1546" fetchpriority="high">
         </div>
-    </nav>
+    </section>
 
-    <!-- ============================ MAIN ============================ -->
-    <main id="main-content">
+    <section class="section alt">
+        <div class="wrap">
+            <h2>Când ajută o expertiză</h2>
+            <div class="grid two"><div class="card"><h3>Cultura a fost afectată</h3><p class="muted">Secetă, arșiță, grindină, îngheț sau alte evenimente antropice. Solicitați evaluarea înainte de recoltare sau de lucrările de prelucrare a solului, cât timp urmele se pot constata.</p></div><div class="card"><h3>Nu sunteți de acord cu o evaluare</h3><p class="muted">Aveți nevoie de un punct de vedere tehnic independent față de cel al asigurătorului sau al altei părți.</p></div><div class="card"><h3>Aveți un litigiu</h3><p class="muted">Cazul cere lămuriri tehnice despre cultură, teren sau tehnologia aplicată.</p></div><div class="card"><h3>Suprafața este greu de verificat</h3><p class="muted">Parcele întinse sau greu accesibile, care se pot cartografia cu drona și tehnologie GIS.</p></div></div>
+        </div>
+    </section>
 
-        <!-- HERO -->
-        <header class="relative pt-32 pb-20 md:pt-44 md:pb-32 hero-gradient overflow-hidden">
-            <div class="absolute inset-0 opacity-10" aria-hidden="true">
-                <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
-                    <path d="M0 100 C 20 0 50 0 100 100 Z" fill="white"/>
-                </svg>
-            </div>
-            <div class="absolute -right-4 -top-4 w-48 h-48 md:w-96 md:h-96 bg-accent-green/20 rounded-full blur-3xl" aria-hidden="true"></div>
-
-            <div class="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 gap-12 items-center">
-                <div>
-                    <span class="inline-block px-3 py-1 bg-white/10 text-emerald-200 text-xs font-bold uppercase tracking-widest rounded-full mb-6 border border-white/20">Specialist în agricultură · Sibiu</span>
-                    <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight serif">
-                        Consultanță și evaluare tehnică pentru <em class="text-emerald-400 not-italic">agricultura românească</em>
-                    </h1>
-                    <p class="text-lg text-emerald-50/80 mb-10 max-w-xl">
-                        Diagnoză agronomică bazată pe date exacte, teledetecție UAV, GIS și IoT. Evaluare daune agricole și furnizare de capitole tehnice în studii de fezabilitate și expertize agricole.
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="#contact" aria-label="Solicită colaborare tehnică agricolă cu Dr. Ing. Tiberiu Drăghici" class="px-8 py-4 bg-emerald-500 text-white font-bold rounded-xl text-center hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-900/20">Solicită colaborare</a>
-                        <a href="#servicii" aria-label="Descoperă serviciile de expertiză tehnică agricolă" class="px-8 py-4 bg-white/10 text-white font-bold rounded-xl text-center border border-white/20 hover:bg-white/20 transition-all backdrop-blur-sm">Descoperă serviciile</a>
-                    </div>
-                </div>
-                <div class="relative">
-                    <figure class="aspect-square bg-emerald-800/30 rounded-3xl border border-white/10 p-4 relative overflow-hidden">
-                        <div class="w-full h-full rounded-2xl overflow-hidden bg-tech-green">
-                            <img
-                                src="Prezentare.jpg"
-                                alt="Dr. Ing. Tiberiu Drăghici, specialist agricol din Sibiu — portret profesional"
-                                width="600"
-                                height="600"
-                                loading="eager"
-                                fetchpriority="high"
-                                decoding="async"
-                                class="w-full h-full object-cover"
-                            >
-                        </div>
-                        <figcaption class="absolute bottom-8 left-8 right-8 glass-card p-4 rounded-2xl">
-                            <div class="flex justify-center items-center">
-                                <p class="text-xs font-bold uppercase tracking-wider text-accent-green text-center">Specialistul tău în agricultură și digitalizare</p>
-                            </div>
-                        </figcaption>
-                    </figure>
-                </div>
-            </div>
-        </header>
-
-        <!-- INSTRUMENTE -->
-        <section id="instrumente" class="py-20 bg-white" aria-labelledby="h2-instrumente">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="text-center mb-12 fade-up">
-                    <p class="text-xs font-bold uppercase tracking-widest text-emerald-600 mb-3">Dotare tehnică &amp; academică</p>
-                    <h2 id="h2-instrumente" class="text-3xl md:text-4xl font-bold text-tech-green serif mb-4">Instrumente și competențe</h2>
-                    <div class="section-line" aria-hidden="true"></div>
-                    <p class="max-w-2xl mx-auto text-slate-600">
-                        Metodologii de cercetare academică combinate cu platforme moderne de teledetecție și senzoristică pentru diagnoze agronomice de înaltă precizie.
-                    </p>
-                </div>
-
-                <dl class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
-                    <div class="instrument-badge rounded-2xl p-6 text-center fade-up">
-                        <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-accent-green mx-auto mb-3" aria-hidden="true">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
-                        </div>
-                        <dt class="text-2xl font-bold text-tech-green serif mb-1">PhD</dt>
-                        <dd class="text-xs font-semibold text-emerald-600 uppercase tracking-wider">Doctorat în agronomie</dd>
-                    </div>
-                    <div class="instrument-badge rounded-2xl p-6 text-center fade-up">
-                        <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-accent-green mx-auto mb-3" aria-hidden="true">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
-                        </div>
-                        <dt class="text-2xl font-bold text-tech-green serif mb-1">UAV</dt>
-                        <dd class="text-xs font-semibold text-emerald-600 uppercase tracking-wider">Pilot certificat A1/A3-A2</dd>
-                    </div>
-                    <div class="instrument-badge rounded-2xl p-6 text-center fade-up">
-                        <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-accent-green mx-auto mb-3" aria-hidden="true">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
-                        </div>
-                        <dt class="text-2xl font-bold text-tech-green serif mb-1">GIS</dt>
-                        <dd class="text-xs font-semibold text-emerald-600 uppercase tracking-wider">Analiză geospațială</dd>
-                    </div>
-                    <div class="instrument-badge rounded-2xl p-6 text-center fade-up">
-                        <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-accent-green mx-auto mb-3" aria-hidden="true">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                        </div>
-                        <dt class="text-2xl font-bold text-tech-green serif mb-1">IoT</dt>
-                        <dd class="text-xs font-semibold text-emerald-600 uppercase tracking-wider">Senzoristică agri</dd>
-                    </div>
-                </dl>
-
-                <!-- LIVRABILE -->
-                <div class="bg-organic-beige rounded-3xl p-8 md:p-12 fade-up mt-8 border border-emerald-100/50">
-                    <div class="flex flex-col md:flex-row gap-10 items-center md:items-start">
-                        <!-- Titlu secțiune -->
-                        <div class="md:w-1/3 flex flex-col items-center md:items-start justify-center text-center md:text-left md:sticky md:top-24">
-                            <p class="text-xs font-bold uppercase tracking-widest text-emerald-600 mb-2">Rezultate concrete</p>
-                            <h3 class="text-3xl md:text-4xl font-bold text-tech-green serif">Livrabile</h3>
-                            <p class="text-sm text-slate-500 mt-3 max-w-xs">Documentație clară, fundamentată științific și adaptată cerințelor instituționale.</p>
-                        </div>
-                        
-                        <!-- Grid Carduri Livrabile -->
-                        <div class="md:w-2/3 grid sm:grid-cols-2 gap-4">
-                            
-                            <!-- Card 1 -->
-                            <div class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-emerald-50 shadow-sm hover:shadow-md transition-shadow group">
-                                <div class="w-12 h-12 bg-emerald-50 text-accent-green rounded-xl flex items-center justify-center shrink-0 group-hover:bg-accent-green group-hover:text-white transition-colors">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" /></svg>
-                                </div>
-                                <p class="text-sm font-semibold text-slate-700 leading-snug">Caracterizare climatică și evaluare risc abiotic</p>
-                            </div>
-
-                            <!-- Card 2 -->
-                            <div class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-emerald-50 shadow-sm hover:shadow-md transition-shadow group">
-                                <div class="w-12 h-12 bg-emerald-50 text-accent-green rounded-xl flex items-center justify-center shrink-0 group-hover:bg-accent-green group-hover:text-white transition-colors">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
-                                </div>
-                                <p class="text-sm font-semibold text-slate-700 leading-snug">Evaluarea tehnologiei de producție propuse</p>
-                            </div>
-
-                            <!-- Card 3 -->
-                            <div class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-emerald-50 shadow-sm hover:shadow-md transition-shadow group">
-                                <div class="w-12 h-12 bg-emerald-50 text-accent-green rounded-xl flex items-center justify-center shrink-0 group-hover:bg-accent-green group-hover:text-white transition-colors">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
-                                </div>
-                                <p class="text-sm font-semibold text-slate-700 leading-snug">Capitol agronomic pentru studii de fezabilitate</p>
-                            </div>
-
-                            <!-- Card 4 -->
-                            <div class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-emerald-50 shadow-sm hover:shadow-md transition-shadow group">
-                                <div class="w-12 h-12 bg-emerald-50 text-accent-green rounded-xl flex items-center justify-center shrink-0 group-hover:bg-accent-green group-hover:text-white transition-colors">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" /></svg>
-                                </div>
-                                <p class="text-sm font-semibold text-slate-700 leading-snug">Hărți multispectrale și indici de vegetație</p>
-                            </div>
-
-                            <!-- Card 5 -->
-                            <div class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-emerald-50 shadow-sm hover:shadow-md transition-shadow group">
-                                <div class="w-12 h-12 bg-emerald-50 text-accent-green rounded-xl flex items-center justify-center shrink-0 group-hover:bg-accent-green group-hover:text-white transition-colors">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" /></svg>
-                                </div>
-                                <p class="text-sm font-semibold text-slate-700 leading-snug">Rapoarte de constatare daune pentru asigurători</p>
-                            </div>
-
-                            <!-- Card 6 -->
-                            <div class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-emerald-50 shadow-sm hover:shadow-md transition-shadow group">
-                                <div class="w-12 h-12 bg-emerald-50 text-accent-green rounded-xl flex items-center justify-center shrink-0 group-hover:bg-accent-green group-hover:text-white transition-colors">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" /></svg>
-                                </div>
-                                <p class="text-sm font-semibold text-slate-700 leading-snug">Proiectare și implementare automatizări în agricultură</p>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SERVICII -->
-        <section id="servicii" class="py-24 bg-organic-beige" aria-labelledby="h2-servicii">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="self-center mb-16 fade-up">
-                    <h2 id="h2-servicii" class="text-3xl md:text-4xl font-bold text-tech-green serif mb-1 text-center w-full">Servicii</h2>
-                    <div class="section-line" aria-hidden="true"></div>
-                </div>
-
-                <div class="grid md:grid-cols-3 gap-8">
-
-                    <!-- Serviciu 1: Asigurări -->
-                    <article class="service-card bg-white rounded-2xl overflow-hidden border border-emerald-50 flex flex-col fade-up">
-                        <div class="bg-accent-green p-6">
-                            <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mb-4" aria-hidden="true">
-                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-                            </div>
-                            <h3 class="text-xl font-bold text-white serif">Evaluare daune agricole</h3>
-                            <p class="text-emerald-200 text-sm mt-2">Pentru companii de asigurări</p>
-                        </div>
-                        <div class="p-8 flex flex-col flex-grow">
-                            <p class="text-slate-600 text-sm mb-6 flex-grow text-justify">
-                                Evaluarea riguroasă a daunelor cauzate de secetă, arșiță, grindină sau îngheț prin metodologii științifice. Includ determinarea capacității de regenerare și estimarea pierderilor reale de producție.
-                            </p>
-                            <ul class="space-y-2 text-sm text-slate-600 mb-8">
-                                <li class="flex items-center space-x-2"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full shrink-0" aria-hidden="true"></span><span>Diagnoză fiziologică și teledetecție</span></li>
-                                <li class="flex items-center space-x-2"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full shrink-0" aria-hidden="true"></span><span>Rapoarte de constatare conforme normelor</span></li>
-                                <li class="flex items-center space-x-2"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full shrink-0" aria-hidden="true"></span><span>Deplasare în teren · Regiunea Centru</span></li>
-                            </ul>
-                            <a href="#contact" aria-label="Solicită constatare daune agricole" class="block w-full py-3 bg-accent-green text-white font-bold rounded-xl text-center text-sm hover:bg-tech-green transition-all">Solicită constatare</a>
-                        </div>
-                    </article>
-
-                    <!-- Serviciu 2: Studii de fezabilitate -->
-                    <article class="service-card bg-white rounded-2xl overflow-hidden border border-emerald-50 flex flex-col fade-up">
-                        <div class="bg-tech-green p-6">
-                            <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mb-4" aria-hidden="true">
-                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                            </div>
-                            <h3 class="text-xl font-bold text-white serif">Capitol tehnic în studii de fezabilitate</h3>
-                            <p class="text-emerald-300 text-sm mt-2">Pentru firme de consultanță &amp; proiectanți</p>
-                        </div>
-                        <div class="p-8 flex flex-col flex-grow">
-                            <p class="text-slate-600 text-sm mb-6 flex-grow text-justify">
-                                Capitole tehnice pentru documentații de investiții (PNRR, AFIR, fonduri private). Analiză geospațială, caracterizare pedoclimatică și evaluarea tehnologiei propuse.
-                            </p>
-                            <ul class="space-y-2 text-sm text-slate-600 mb-8">
-                                <li class="flex items-center space-x-2"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full shrink-0" aria-hidden="true"></span><span>Caracterizare climatică &amp; risc abiotic</span></li>
-                                <li class="flex items-center space-x-2"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full shrink-0" aria-hidden="true"></span><span>Evaluarea tehnologiei de producție</span></li>
-                                <li class="flex items-center space-x-2"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full shrink-0" aria-hidden="true"></span><span>Modele de producție &amp; scenarii climatice</span></li>
-                            </ul>
-                            <a href="#contact" aria-label="Propune colaborare pentru capitol tehnic în studiu de fezabilitate" class="block w-full py-3 bg-tech-green text-white font-bold rounded-xl text-center text-sm hover:bg-accent-green transition-all">Propune colaborare</a>
-                        </div>
-                    </article>
-
-                    <!-- Serviciu 3: Teledetectie & cercetare -->
-                    <article class="service-card bg-white rounded-2xl overflow-hidden border border-emerald-50 flex flex-col fade-up">
-                        <div style="background: linear-gradient(135deg, #2d5a27, #c5a059)" class="p-6">
-                            <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mb-4" aria-hidden="true">
-                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
-                            </div>
-                            <h3 class="text-xl font-bold text-white serif">Teledetecție UAV &amp; cercetare aplicată</h3>
-                            <p class="text-white/70 text-sm mt-2">Pentru fermieri, cercetători &amp; ONG-uri</p>
-                        </div>
-                        <div class="p-8 flex flex-col flex-grow">
-                            <p class="text-slate-600 text-sm mb-6 flex-grow text-justify">
-                                Zboruri UAV multispectrale, procesare imagini și cartografierea variabilității parcelelor. Identificarea zonelor de stres și optimizarea aplicării inputurilor bazată pe date reale.
-                            </p>
-                            <ul class="space-y-2 text-sm text-slate-600 mb-8">
-                                <li class="flex items-center space-x-2"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full shrink-0" aria-hidden="true"></span><span>Hărți NDVI și indici de vegetație</span></li>
-                                <li class="flex items-center space-x-2"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full shrink-0" aria-hidden="true"></span><span>Monitorizare IoT și senzorică agricolă</span></li>
-                                <li class="flex items-center space-x-2"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full shrink-0" aria-hidden="true"></span><span>Rapoarte de specialitate &amp; cercetare</span></li>
-                            </ul>
-                            <a href="#contact" aria-label="Solicită informații despre teledetecție UAV și cercetare aplicată" class="block w-full py-3 text-accent-green font-bold rounded-xl text-center text-sm border-2 border-accent-green hover:bg-accent-green hover:text-white transition-all">Solicită informații</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- EXPERIENȚE -->
-        <section id="experiente" class="py-16 bg-white border-b border-emerald-100" aria-labelledby="h2-experiente">
-            <div class="max-w-7xl mx-auto px-6 text-center">
-                <h2 id="h2-experiente" class="text-2xl md:text-3xl font-bold text-tech-green mb-6">Experiențe și proiecte personale</h2>
-                <a href="experiente.html" aria-label="Vezi timeline-ul detaliat al proiectelor de cercetare și experiențelor profesionale" class="inline-block px-8 py-4 bg-white text-tech-green font-bold rounded-xl border-2 border-tech-green hover:bg-tech-green hover:text-white transition-all shadow-sm">
-                    Vezi timeline proiecte și experiențe
-                </a>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section id="contact" class="py-24 bg-white" aria-labelledby="h2-contact">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="bg-organic-beige rounded-3xl shadow-xl overflow-hidden flex flex-col md:flex-row">
-
-                    <div class="bg-accent-green p-10 md:p-12 text-white md:w-2/5">
-                        <h2 id="h2-contact" class="text-3xl font-bold text-center serif my-10">Contact</h2>
-                        <p class="text-3xl font-bold text-center serif mx-auto mb-10 text-justify md:text-center">
-                            Dr. Ing. Tiberiu Drăghici
-                        </p>
-                        <address class="space-y-5 not-italic">
-                            <a href="mailto:drgtiberiu@gmail.com" class="flex items-center space-x-4 hover:text-emerald-200 transition-colors group" aria-label="Trimite email la drgtiberiu@gmail.com">
-                                <div class="w-10 h-10 bg-white/15 rounded-xl flex items-center justify-center group-hover:bg-white/25 transition-all shrink-0" aria-hidden="true">
-                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                                </div>
-                                <span class="font-semibold">drgtiberiu@gmail.com</span>
-                            </a>
-                            <a href="https://www.upwork.com/freelancers/~01bc0040b4eaa3fdcf?mp_source=share" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-4 hover:text-emerald-200 transition-colors group" aria-label="Vezi profilul Upwork al Dr. Ing. Tiberiu Drăghici">
-                                <div class="w-10 h-10 bg-white/15 rounded-xl flex items-center justify-center group-hover:bg-white/25 transition-all shrink-0" aria-hidden="true">
-                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>
-                                </div>
-                                <span class="font-semibold">Upwork</span>
-                            </a>
-                            <div class="flex items-center space-x-4">
-                                <div class="w-10 h-10 bg-white/15 rounded-xl flex items-center justify-center shrink-0" aria-hidden="true">
-                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                                </div>
-                                <span class="font-semibold">Sibiu, România</span>
-                            </div>
-                        </address>
-
-                        <div class="mt-10 pt-8 border-t border-white/20">
-                            <p class="text-xs text-emerald-200 uppercase tracking-widest font-bold mb-2">Arie de acoperire</p>
-                            <p class="text-sm text-emerald-100/80">Deplasări în teren în Regiunea Centru (Sibiu, Brașov, Alba, Mureș, Harghita, Covasna). Studii tehnice în toată țara.</p>
-                        </div>
-                    </div>
-
-                    <div class="p-10 md:p-12 md:w-3/5">
-                        <h3 id="form-title" class="text-2xl font-bold text-tech-green serif mb-6">Solicitați o colaborare</h3>
-                        <form action="https://formspree.io/f/mdalwkkz" method="POST" class="space-y-6" aria-labelledby="form-title">
-                            <div class="grid sm:grid-cols-2 gap-6">
-                                <div>
-                                    <label for="nume" class="block text-sm font-bold text-tech-green uppercase tracking-wider mb-2">Nume complet *</label>
-                                    <input type="text" id="nume" name="nume" required placeholder="Ion Popescu" autocomplete="name" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-all text-sm">
-                                </div>
-                                <div>
-                                    <label for="companie" class="block text-sm font-bold text-tech-green uppercase tracking-wider mb-2">Companie / Organizație</label>
-                                    <input type="text" id="companie" name="companie" placeholder="Ex: Firma de Consultanță S.R.L." autocomplete="organization" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-all text-sm">
-                                </div>
-                                <div>
-                                    <label for="phone" class="block text-sm font-bold text-tech-green uppercase tracking-wider mb-2">Număr de telefon *</label>
-                                    <input type="tel" id="phone" name="phone" required placeholder="Ex: 0724 000 000" autocomplete="tel" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-all text-sm">
-                                </div>
-                                <div>
-                                    <label for="email" class="block text-sm font-bold text-tech-green uppercase tracking-wider mb-2">Email *</label>
-                                    <input type="email" id="email" name="email" required placeholder="contact@domeniu.com" autocomplete="email" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-all text-sm">
-                                </div>
-                            </div>
-                            <div>
-                                <label for="tip_colaborare" class="block text-sm font-bold text-tech-green uppercase tracking-wider mb-2">Tip colaborare</label>
-                                <select id="tip_colaborare" name="tip_colaborare" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-all text-sm bg-white cursor-pointer">
-                                    <option value="Evaluare Daune">Evaluare daune agricole</option>
-                                    <option value="Studiu Fezabilitate">Capitol tehnic în studiu de fezabilitate</option>
-                                    <option value="Teledetectie UAV">Teledetecție UAV &amp; GIS</option>
-                                    <option value="Cercetare">Cercetare aplicată &amp; rapoarte de specialitate</option>
-                                    <option value="Altele">Altele</option>
-                                </select>
-                            </div>
-                            <div>
-                                <label for="mesaj" class="block text-sm font-bold text-tech-green uppercase tracking-wider mb-2">Mesaj *</label>
-                                <textarea id="mesaj" name="mesaj" rows="4" required placeholder="Descrieți pe scurt nevoia dumneavoastră, cultura afectată, suprafața și județul..." class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-all text-sm"></textarea>
-                            </div>
-                            <button type="submit" class="w-full py-4 bg-tech-green text-white font-bold rounded-xl hover:bg-accent-green transition-all shadow-lg text-sm uppercase tracking-wider">
-                                Trimite mesajul
-                            </button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- ============================ FOOTER ============================ -->
-    <footer class="py-10 border-t border-emerald-100 bg-organic-beige">
-        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
-            <div class="flex items-center space-x-2">
-                <div class="w-7 h-7 bg-accent-green rounded-full flex items-center justify-center text-white font-bold text-xs" aria-hidden="true">TD</div>
-                <p class="text-tech-green font-bold text-sm">Dr. Ing. Tiberiu Drăghici</p>
-            </div>
-            <p class="text-xs text-slate-400">© <time datetime="2026">2026</time> · Specialist în agricultură · Sibiu, România · Toate drepturile rezervate.</p>
-            <div class="flex space-x-4 text-xs text-slate-400">
-                <a href="mailto:drgtiberiu@gmail.com" class="hover:text-accent-green transition-colors">drgtiberiu@gmail.com</a>
+    <section class="section" id="servicii">
+        <div class="wrap">
+            <h2>Servicii</h2>
+            <article id="s1" class="card card-main">
+                <h3>Expertiză tehnică agricolă</h3>
+                <p class="muted">Judiciară și extrajudiciară, inclusiv evaluarea daunelor. Pentru fermieri, asigurători, instituții și avocați.</p>
+                <p>Se constată starea culturii, se stabilește cauza pagubei, se estimează pierderea de producție și se analizează capacitatea plantelor de a se regenera.</p>
+                <p><strong>Livrabile:</strong></p>
+                <ul><li>raport de expertiză sau de constatare;</li><li>estimarea pierderilor de producție;</li><li>hărți ale suprafeței afectate, când cazul cere survol.</li></ul>
+                <p><a class="btn" href="#contact">Solicitați o evaluare</a></p>
+            </article>
+            <div class="grid two">
+            <article id="s2" class="card ">
+                <h3>Capitole tehnice în studii de fezabilitate</h3>
+                <p class="muted">AFIR, PNRR și fonduri private. Pentru fermieri, firme de consultanță și proiectanți.</p>
+                
+                <p><strong>Livrabile:</strong></p>
+                <ul><li>caracterizare pedoclimatică și evaluarea riscului abiotic;</li><li>evaluarea tehnologiei de producție propuse;</li><li>modele de producție și scenarii climatice.</li></ul>
+                <p><a href="#contact">Solicitați un capitol tehnic</a></p>
+            </article>
+            <article id="s3" class="card ">
+                <h3>Teledetecție UAV, GIS și agricultură de precizie</h3>
+                <p class="muted">Pentru ferme, cercetători și organizații.</p>
+                
+                <p><strong>Livrabile:</strong></p>
+                <ul><li>hărți multispectrale și indici de vegetație aleși în funcție de obiectivele urmărite (de exemplu NDVI, NDRE);</li><li>cartografierea variabilității parcelelor și a zonelor de stres;</li><li>recomandări pentru aplicarea diferențiată a inputurilor (semințe, îngrășăminte, tratamente), când acestea fac parte din obiective.</li></ul>
+                <p><a href="#contact">Solicitați o cartare</a></p>
+            </article>
             </div>
         </div>
-    </footer>
+    </section>
 
-    <!-- ============================ SCRIPTS ============================ -->
-    <!-- GoatCounter Analytics -->
-    <script data-goatcounter="https://sitepersonal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <section class="section alt" id="etape">
+        <div class="wrap">
+            <h2>Etapele colaborării</h2>
+            <ol class="steps grid three"><li><h3>Trimiteți solicitarea</h3><p>Indicați locația exactă a parcelei sau a parcelelor, cultura, suprafața și evenimentul. Ulterior se stabilesc documentele necesare și condițiile colaborării.</p></li><li><h3>Constatare în teren</h3><p>Verificarea parcelei, măsurători și, când este util, survol cu drona. Datele se analizează împreună cu documentele primite.</p></li><li><h3>Primiți raportul</h3><p>Raportul cuprinde constatările și concluziile. În cauzele din instanță include metoda folosită, hărți și fotografii.</p></li></ol>
+            <p class="note">Într-un proces, expertiza judiciară este dispusă de instanță sau de organul judiciar, iar pașii urmează procedura legală.</p>
+        </div>
+    </section>
 
-    <script>
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    <section class="section" id="experienta">
+        <div class="wrap split">
+            <div>
+                <h2>Pregătire și experiență</h2>
+<p>Constatarea în teren, survolul cu drona, analiza datelor și raportul sunt realizate de aceeași persoană.</p>
+                <ul><li>Expert tehnic judiciar, specializarea Agricultură.</li><li>Doctorat în agronomie cu teza de doctorat în fiziologia plantelor (stres abiotic).</li><li> Cadru didactic universitar la Universitatea Lucian Blaga din Sibiu (ULBS), Facultatea de Științe Agricole, Industrie Alimentară și Protecția Mediului.</li><li>Pilot UAV (dronă) certificat de Autoritatea Aeronautică Civilă Română, categoriile A1/A3 și A2.</li><li>Asistență tehnică cu drona pentru control APIA: cartarea pajiștilor montane din Munții Făgăraș.</li><li>Inginer agronom în consultanță agricolă (2020-2022): ridicări topografice, fișe tehnologice, rapoarte pentru APIA, Camere Agricole și primării.</li><li>Membru într-un grantt de cercetare al Academiei Oamenilor de Știință din România (AOȘR) 2026-2027.</li></ul>
+                <p><a href="experiente.html">Vedeți experiențele</a></p>
+            </div>
+            <img src="APIA/Apia1.jpg" alt="Dronă în zbor deasupra pajiștilor din Munții Făgăraș, cu telecomanda în prim-plan" width="1600" height="1200" loading="lazy">
+        </div>
+    </section>
 
-        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    <section class="section alt" id="intrebari">
+        <div class="wrap narrow">
+            <h2>Întrebări frecvente</h2>
+            <details class="faq"><summary>Când trebuie să vă contactez după o pagubă?</summary><p>Cât mai curând. Urmele se pot schimba repede. După recoltare sau după lucrările de prelucrare a solului, o parte nu mai pot fi constatate.</p></details><details class="faq"><summary>Ce diferență este între expertiza judiciară și cea extrajudiciară?</summary><p>Expertiza judiciară este dispusă într-un proces. Cea extrajudiciară este cerută direct de dumneavoastră, în afara unui proces.</p></details><details class="faq"><summary>Am deja un proces. Pot apela la dumneavoastră?</summary><p>Da. Se poate solicita participarea ca expert parte, cu încuviințarea instanței.</p></details><details class="faq"><summary>Ce date să pregătesc?</summary><p>Locația exactă a parcelei sau a parcelelor, cultura, suprafața, data evenimentului, fotografii și documentele de la asigurător sau instituție, dacă există.</p></details><details class="faq"><summary>Unde vă deplasați?</summary><p>În județele Brașov, Sibiu, Alba, Mureș, Harghita și Covasna. Studiile tehnice se pot realiza pentru toată țara.</p></details><details class="faq"><summary>Cât costă?</summary><p>Depinde de cultură, suprafață, locație și tipul problemei. Costul se stabilește după primirea solicitării.</p></details>
+        </div>
+    </section>
 
-        const mobileBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const mobileLinks = mobileMenu.querySelectorAll('a');
-
-        mobileBtn.addEventListener('click', () => {
-            const isHidden = mobileMenu.classList.toggle('hidden');
-            mobileBtn.setAttribute('aria-expanded', String(!isHidden));
-            mobileBtn.setAttribute('aria-label', isHidden ? 'Deschide meniu' : 'Închide meniu');
-        });
-
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-                mobileBtn.setAttribute('aria-expanded', 'false');
-                mobileBtn.setAttribute('aria-label', 'Deschide meniu');
-            });
-        });
-    </script>
-
+    <section class="section" id="contact">
+        <div class="wrap narrow">
+            <h2>Solicitați o evaluare</h2>
+            <p class="muted">Indicați locația parcelei, cultura și ce s-a întâmplat. Documentele necesare și condițiile colaborării se stabilesc după primirea solicitării.</p>
+            <form id="form" action="https://formspree.io/f/mdalwkkz" method="POST" data-ok="Solicitarea a fost trimisă. Veți primi răspunsul la datele de contact indicate." data-err="Mesajul nu a fost trimis. Încercați din nou sau scrieți la drgtiberiu@gmail.com.">
+                <div class="field"><label for="nume">Nume și prenume</label><input id="nume" name="nume" type="text" autocomplete="name" required></div>
+                <div class="field"><label for="phone">Telefon de contact</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+                <div class="field"><label for="email">Email (opțional)</label><input id="email" name="email" type="email" autocomplete="email"></div>
+                <div class="field"><label for="tip">Ce aveți nevoie</label><select id="tip" name="tip_colaborare"><option>Expertiză sau evaluare de daune</option><option>Capitol tehnic pentru studiu de fezabilitate</option><option>Teledetecție UAV și GIS</option><option>Altă solicitare</option></select></div>
+                <div class="field full"><label for="locatie">Locația exactă a parcelei sau a parcelelor</label><input id="locatie" name="locatie" type="text" placeholder="Județ, localitate, coordonate" required></div>
+                <div class="field full"><label for="mesaj">Ce s-a întâmplat</label><textarea id="mesaj" name="mesaj" rows="5" placeholder="Cultura, suprafața, data evenimentului" required></textarea></div>
+                <div class="full"><button class="btn" type="submit">Trimiteți solicitarea</button></div>
+                <p class="status full" id="status" role="status"></p>
+            </form>
+            <p class="note">Datele sunt folosite doar pentru a răspunde solicitării. Formularul este transmis prin serviciul Formspree.</p>
+            <p>Email direct: <a href="mailto:drgtiberiu@gmail.com">drgtiberiu@gmail.com</a><br>Zona de deplasare: Regiunea Centru, România</p>
+        </div>
+    </section>
+</main>
+<footer>
+    <div class="wrap">
+        <p>© 2026 Dr. Ing. Tiberiu Drăghici. Expert tehnic judiciar în agricultură. Toate drepturile rezervate.</p>
+        <p><a href="mailto:drgtiberiu@gmail.com">drgtiberiu@gmail.com</a></p>
+    </div>
+</footer>
+<script data-goatcounter="https://sitepersonal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
+const form=document.getElementById('form');
+const status=document.getElementById('status');
+form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const button=form.querySelector('button');
+    button.disabled=true;
+    status.textContent='';
+    try{
+        const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+        if(!r.ok) throw new Error();
+        form.reset();
+        status.textContent=form.dataset.ok;
+    }catch(_){
+        status.textContent=form.dataset.err;
+    }
+    button.disabled=false;
+});
+</script>
 </body>
 </html>
